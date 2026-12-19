@@ -1,0 +1,3 @@
+model,arch,why
+Atria Dawn (Sage S2.1),moe,built on GLM-5.2 (MoE)
+Sage S2.1 Flash,moe,GLM-5.3-Flash architecture (MoE)

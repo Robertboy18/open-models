@@ -1,0 +1,245 @@
+hf_id,task,benchmark,score,setting,source_url
+mistralai/NemoChonk-Flash-422B-A24B-Preview,agents,Terminal-Bench 4.1,44.4,max reasoning effort; Artificial Analysis Intelligence Index v5.0.2,https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview
+mistralai/NemoChonk-Flash-422B-A24B-Preview,agents,Terminal-Bench 4.1,47.0,max reasoning effort; Artificial Analysis Coding Agent Index v2.1,https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview
+mistralai/NemoChonk-Nano-95B-A7B-Preview,agents,Terminal-Bench 4.1,32.8,max reasoning effort; Artificial Analysis Intelligence Index v5.0.2,https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview
+mistralai/NemoChonk-Nano-95B-A7B-Preview,agents,Terminal-Bench 4.1,25.8,max reasoning effort; Artificial Analysis Coding Agent Index v2.1,https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview
+tiiuae/Falcon-H1R-7B,math,AIME25,83.1,reasoning,https://huggingface.co/tiiuae/Falcon-H1R-7B
+tiiuae/Falcon-H1R-7B,math,HMMT25,64.9,reasoning,https://huggingface.co/tiiuae/Falcon-H1R-7B
+tiiuae/Falcon-H1R-7B,math,MATH500,97.4,reasoning,https://huggingface.co/tiiuae/Falcon-H1R-7B
+tiiuae/Falcon-H1R-7B,knowledge,GPQA-D,61.3,reasoning,https://huggingface.co/tiiuae/Falcon-H1R-7B
+tiiuae/Falcon-H1R-7B,knowledge,MMLU-Pro,72.1,reasoning,https://huggingface.co/tiiuae/Falcon-H1R-7B
+tiiuae/Falcon-H1R-7B,knowledge,HLE,11.1,reasoning,https://huggingface.co/tiiuae/Falcon-H1R-7B
+tiiuae/Falcon-H1R-7B,agents,Terminal-Bench Hard,4.9,reasoning,https://huggingface.co/tiiuae/Falcon-H1R-7B
+tiiuae/Falcon-H1-34B-Instruct,math,MATH-500,83.8,,https://huggingface.co/tiiuae/Falcon-H1-34B-Instruct
+tiiuae/Falcon-H1-34B-Instruct,knowledge,GPQA_Diamond,49.66,,https://huggingface.co/tiiuae/Falcon-H1-34B-Instruct
+tiiuae/Falcon-H1-34B-Instruct,knowledge,MMLU-Pro,58.73,,https://huggingface.co/tiiuae/Falcon-H1-34B-Instruct
+tiiuae/Falcon-H1-34B-Instruct,coding,LiveCodeBench,49.71,,https://huggingface.co/tiiuae/Falcon-H1-34B-Instruct
+tiiuae/Falcon-H1-7B-Instruct,math,MATH-500,73.4,,https://huggingface.co/tiiuae/Falcon-H1-7B-Instruct
+tiiuae/Falcon-H1-7B-Instruct,knowledge,GPQA_Diamond,56.9,,https://huggingface.co/tiiuae/Falcon-H1-7B-Instruct
+tiiuae/Falcon-H1-7B-Instruct,knowledge,MMLU-Pro,51.75,,https://huggingface.co/tiiuae/Falcon-H1-7B-Instruct
+tiiuae/Falcon-H1-7B-Instruct,coding,LiveCodeBench,35.03,,https://huggingface.co/tiiuae/Falcon-H1-7B-Instruct
+tiiuae/Falcon-H1-3B-Instruct,math,MATH-500,74.2,,https://huggingface.co/tiiuae/Falcon-H1-3B-Instruct
+tiiuae/Falcon-H1-3B-Instruct,knowledge,GPQA_Diamond,38.72,,https://huggingface.co/tiiuae/Falcon-H1-3B-Instruct
+tiiuae/Falcon-H1-3B-Instruct,knowledge,MMLU-Pro,43.69,,https://huggingface.co/tiiuae/Falcon-H1-3B-Instruct
+tiiuae/Falcon-H1-3B-Instruct,coding,LiveCodeBench,26.81,,https://huggingface.co/tiiuae/Falcon-H1-3B-Instruct
+tiiuae/Falcon-H1-1.5B-Deep-Instruct,math,MATH-500,77.8,,https://huggingface.co/tiiuae/Falcon-H1-1.5B-Deep-Instruct
+tiiuae/Falcon-H1-1.5B-Deep-Instruct,knowledge,GPQA_Diamond,40.57,,https://huggingface.co/tiiuae/Falcon-H1-1.5B-Deep-Instruct
+tiiuae/Falcon-H1-1.5B-Deep-Instruct,knowledge,MMLU-Pro,41.89,,https://huggingface.co/tiiuae/Falcon-H1-1.5B-Deep-Instruct
+tiiuae/Falcon-H1-1.5B-Deep-Instruct,coding,LiveCodeBench,23.87,,https://huggingface.co/tiiuae/Falcon-H1-1.5B-Deep-Instruct
+tiiuae/Falcon-H1-1.5B-Instruct,math,MATH-500,74.0,,https://huggingface.co/tiiuae/Falcon-H1-1.5B-Instruct
+tiiuae/Falcon-H1-1.5B-Instruct,knowledge,GPQA_Diamond,35.19,,https://huggingface.co/tiiuae/Falcon-H1-1.5B-Instruct
+tiiuae/Falcon-H1-1.5B-Instruct,knowledge,MMLU-Pro,37.8,,https://huggingface.co/tiiuae/Falcon-H1-1.5B-Instruct
+tiiuae/Falcon-H1-1.5B-Instruct,coding,LiveCodeBench,17.61,,https://huggingface.co/tiiuae/Falcon-H1-1.5B-Instruct
+tiiuae/Falcon-H1-0.5B-Instruct,math,MATH-500,58.4,,https://huggingface.co/tiiuae/Falcon-H1-0.5B-Instruct
+tiiuae/Falcon-H1-0.5B-Instruct,knowledge,GPQA_Diamond,27.95,,https://huggingface.co/tiiuae/Falcon-H1-0.5B-Instruct
+tiiuae/Falcon-H1-0.5B-Instruct,knowledge,MMLU-Pro,31.03,,https://huggingface.co/tiiuae/Falcon-H1-0.5B-Instruct
+tiiuae/Falcon-H1-0.5B-Instruct,coding,LiveCodeBench,7.05,,https://huggingface.co/tiiuae/Falcon-H1-0.5B-Instruct
+IFM/K2-Horizon-375B-A23B,agents,BrowseComp,72.8,,https://huggingface.co/IFM/K2-Horizon-375B-A23B
+IFM/K2-Horizon-375B-A23B,agents,Terminal-Bench 2.1,70.2,,https://huggingface.co/IFM/K2-Horizon-375B-A23B
+IFM/K2-Horizon-375B-A23B,knowledge,Humanity's Last Exam (without tools),32.0,,https://huggingface.co/IFM/K2-Horizon-375B-A23B
+IFM/K2-Horizon-375B-A23B,knowledge,GPQA Diamond,87.3,,https://huggingface.co/IFM/K2-Horizon-375B-A23B
+IFM/K2-Horizon-MoVA-36B-A4B,agents,Terminal-Bench 2.1,58.6,,https://huggingface.co/IFM/K2-Horizon-MoVA-36B-A4B
+IFM/K2-Horizon-MoVA-36B-A4B,knowledge,Humanity's Last Exam (without tools),25.2,,https://huggingface.co/IFM/K2-Horizon-MoVA-36B-A4B
+IFM/K2-Horizon-MoVA-36B-A4B,knowledge,GPQA Diamond,80.8,,https://huggingface.co/IFM/K2-Horizon-MoVA-36B-A4B
+IFM/K2-Horizon-32B,agents,Terminal-Bench 2.1,62.6,,https://huggingface.co/IFM/K2-Horizon-32B
+IFM/K2-Horizon-32B,knowledge,Humanity's Last Exam (without tools),25.2,,https://huggingface.co/IFM/K2-Horizon-32B
+IFM/K2-Horizon-32B,knowledge,GPQA Diamond,82.8,,https://huggingface.co/IFM/K2-Horizon-32B
+IFM/K2-Horizon-7B,math,HMMT Feb 2026,77.8,,https://huggingface.co/IFM/K2-Horizon-7B
+IFM/K2-Horizon-7B,coding,SWE-bench Verified,72.4,,https://huggingface.co/IFM/K2-Horizon-7B
+IFM/K2-Horizon-7B,knowledge,HLE,19.5,,https://huggingface.co/IFM/K2-Horizon-7B
+IFM/K2-Horizon-7B,agents,Terminal-Bench 2.1,44.6,,https://huggingface.co/IFM/K2-Horizon-7B
+IFM/K2-Horizon-7B,agents,BrowseComp,59.0,,https://huggingface.co/IFM/K2-Horizon-7B
+IFM/K2-Horizon-3.7B,math,HMMT Feb 2026,75.2,,https://huggingface.co/IFM/K2-Horizon-3.7B
+IFM/K2-Horizon-3.7B,coding,SWE-bench Verified,65.6,,https://huggingface.co/IFM/K2-Horizon-3.7B
+IFM/K2-Horizon-3.7B,knowledge,GPQA Diamond,68.9,,https://huggingface.co/IFM/K2-Horizon-3.7B
+IFM/K2-Horizon-3.7B,knowledge,HLE,14.0,,https://huggingface.co/IFM/K2-Horizon-3.7B
+IFM/K2-Horizon-3.7B,agents,Terminal-Bench 2.1,39.7,,https://huggingface.co/IFM/K2-Horizon-3.7B
+IFM/K2-Horizon-0.9B,math,AIME 2025,41.7,,https://huggingface.co/IFM/K2-Horizon-0.9B
+IFM/K2-Horizon-0.9B,math,AIME 2026,48.5,,https://huggingface.co/IFM/K2-Horizon-0.9B
+IFM/K2-Horizon-0.9B,math,HMMT Feb 2026,25.8,,https://huggingface.co/IFM/K2-Horizon-0.9B
+IFM/K2-Horizon-0.9B,knowledge,GPQA Diamond,27.3,,https://huggingface.co/IFM/K2-Horizon-0.9B
+IFM/K2-Horizon-0.9B,coding,LiveCodeBench v6,37.4,,https://huggingface.co/IFM/K2-Horizon-0.9B
+inception42/Jais-3-375B-A23B,agents,Terminal Bench 2.1,73.8,,https://huggingface.co/inception42/Jais-3-375B-A23B
+inception42/Jais-3-375B-A23B,coding,SWE-Bench Verified (Offline),70.2,,https://huggingface.co/inception42/Jais-3-375B-A23B
+inception42/Jais-3-375B-A23B,agents,BrowseComp Discard-all@95k,72.6,,https://huggingface.co/inception42/Jais-3-375B-A23B
+inception42/Jais-3-MoVA-36B-A4B,agents,Terminal Bench 2.1,67.3,,https://huggingface.co/inception42/Jais-3-MoVA-36B-A4B
+inception42/Jais-3-MoVA-36B-A4B,coding,SWE-Bench Verified (Offline),72.8,,https://huggingface.co/inception42/Jais-3-MoVA-36B-A4B
+inception42/Jais-3-32B,agents,Terminal Bench 2.1,63.7,,https://huggingface.co/inception42/Jais-3-32B
+inception42/Jais-3-32B,coding,SWE-Bench Verified (Offline),72.4,,https://huggingface.co/inception42/Jais-3-32B
+inception42/Jais-3-7B,agents,Terminal Bench 2.1,46.4,,https://huggingface.co/inception42/Jais-3-7B
+inception42/Jais-3-7B,coding,SWE-Bench Verified (Offline),70.2,,https://huggingface.co/inception42/Jais-3-7B
+inception42/Jais-3-3.7B,agents,Terminal Bench 2.1,41.2,,https://huggingface.co/inception42/Jais-3-3.7B
+CohereLabs/North-Micro-Vision-Instruct,knowledge,MMLU-Pro test,0.307,reported as fraction,https://huggingface.co/CohereLabs/North-Micro-Vision-Instruct
+llm-jp/llm-jp-4-vl-9b,knowledge,GPQA (N=198),40.9,,https://huggingface.co/llm-jp/llm-jp-4-vl-9b
+sarvamai/sarvam-105b-1711,agents,τ²-Bench,85.5,BF16 weights column,https://huggingface.co/sarvamai/sarvam-105b-1711
+sarvamai/sarvam-105b-1711,knowledge,MMLU-Pro,85.2,BF16 weights column,https://huggingface.co/sarvamai/sarvam-105b-1711
+sarvamai/sarvam-105b-1711,knowledge,GPQA Diamond,80.4,BF16 weights column,https://huggingface.co/sarvamai/sarvam-105b-1711
+sarvamai/sarvam-105b-1711,knowledge,Humanity's Last Exam,12.3,BF16 weights column,https://huggingface.co/sarvamai/sarvam-105b-1711
+sarvamai/sarvam-105b-1711,agents,BrowseComp,41.4,BF16 weights column,https://huggingface.co/sarvamai/sarvam-105b-1711
+sarvamai/sarvam-105b-1711,math,AIME 2025,87.9,BF16 weights column,https://huggingface.co/sarvamai/sarvam-105b-1711
+sarvamai/sarvam-105b-1711,math,AIME 2026,89.7,BF16 weights column,https://huggingface.co/sarvamai/sarvam-105b-1711
+sarvamai/sarvam-105b-1711,math,HMMT Feb 2025,78.0,BF16 weights column,https://huggingface.co/sarvamai/sarvam-105b-1711
+sarvamai/sarvam-105b-1711,math,HMMT Nov 2025,81.5,BF16 weights column,https://huggingface.co/sarvamai/sarvam-105b-1711
+sarvamai/sarvam-105b-1711,math,HMMT Feb 2026,71.8,BF16 weights column,https://huggingface.co/sarvamai/sarvam-105b-1711
+sarvamai/sarvam-105b-1711,coding,LiveCodeBench v6,75.3,BF16 weights column,https://huggingface.co/sarvamai/sarvam-105b-1711
+sarvamai/sarvam-30b,math,Math500,97.0,,https://huggingface.co/sarvamai/sarvam-30b
+sarvamai/sarvam-30b,knowledge,MMLU Pro,80.0,,https://huggingface.co/sarvamai/sarvam-30b
+sarvamai/sarvam-30b,knowledge,GPQA Diamond,66.5,,https://huggingface.co/sarvamai/sarvam-30b
+sarvamai/sarvam-30b,math,AIME 25,88.3,no tools,https://huggingface.co/sarvamai/sarvam-30b
+sarvamai/sarvam-30b,math,AIME 25,96.7,with tools,https://huggingface.co/sarvamai/sarvam-30b
+sarvamai/sarvam-30b,math,HMMT (Feb 25),73.3,,https://huggingface.co/sarvamai/sarvam-30b
+sarvamai/sarvam-30b,math,HMMT (Nov 25),74.2,,https://huggingface.co/sarvamai/sarvam-30b
+sarvamai/sarvam-30b,agents,BrowseComp,35.5,,https://huggingface.co/sarvamai/sarvam-30b
+sarvamai/sarvam-30b,coding,SWE Bench Verified,34.0,,https://huggingface.co/sarvamai/sarvam-30b
+sarvamai/sarvam-30b,agents,τ² Bench (avg.),45.7,,https://huggingface.co/sarvamai/sarvam-30b
+LGAI-EXAONE/K-EXAONE-2.0-750B-A37B,knowledge,MMLU-Pro,83.5,,https://huggingface.co/LGAI-EXAONE/K-EXAONE-2.0-750B-A37B
+LGAI-EXAONE/K-EXAONE-2.0-750B-A37B,knowledge,GPQA-Diamond,82.2,,https://huggingface.co/LGAI-EXAONE/K-EXAONE-2.0-750B-A37B
+LGAI-EXAONE/K-EXAONE-2.0-750B-A37B,knowledge,Humanity's Last Exam,18.3,,https://huggingface.co/LGAI-EXAONE/K-EXAONE-2.0-750B-A37B
+LGAI-EXAONE/K-EXAONE-2.0-750B-A37B,math,AIME 2026,92.3,,https://huggingface.co/LGAI-EXAONE/K-EXAONE-2.0-750B-A37B
+LGAI-EXAONE/K-EXAONE-2.0-750B-A37B,math,HMMT Feb 2026,78.4,,https://huggingface.co/LGAI-EXAONE/K-EXAONE-2.0-750B-A37B
+LGAI-EXAONE/K-EXAONE-2.0-750B-A37B,coding,SWE Bench Verified,68.2,,https://huggingface.co/LGAI-EXAONE/K-EXAONE-2.0-750B-A37B
+LGAI-EXAONE/K-EXAONE-2.0-750B-A37B,agents,Terminal-Bench 2.1,43.8,,https://huggingface.co/LGAI-EXAONE/K-EXAONE-2.0-750B-A37B
+LGAI-EXAONE/EXAONE-4.5-33B,math,AIME 2025,92.9,reasoning,https://huggingface.co/LGAI-EXAONE/EXAONE-4.5-33B
+LGAI-EXAONE/EXAONE-4.5-33B,math,AIME 2026,92.6,reasoning,https://huggingface.co/LGAI-EXAONE/EXAONE-4.5-33B
+LGAI-EXAONE/EXAONE-4.5-33B,knowledge,GPQA-Diamond,80.5,reasoning,https://huggingface.co/LGAI-EXAONE/EXAONE-4.5-33B
+LGAI-EXAONE/EXAONE-4.5-33B,coding,LiveCodeBench v6,81.4,reasoning,https://huggingface.co/LGAI-EXAONE/EXAONE-4.5-33B
+LGAI-EXAONE/EXAONE-4.5-33B,knowledge,MMLU-Pro,83.3,reasoning,https://huggingface.co/LGAI-EXAONE/EXAONE-4.5-33B
+LGAI-EXAONE/EXAONE-4.0-1.2B,knowledge,MMLU-Pro,59.3,reasoning mode,https://huggingface.co/LGAI-EXAONE/EXAONE-4.0-1.2B
+LGAI-EXAONE/EXAONE-4.0-1.2B,knowledge,GPQA-Diamond,52.0,reasoning mode,https://huggingface.co/LGAI-EXAONE/EXAONE-4.0-1.2B
+LGAI-EXAONE/EXAONE-4.0-1.2B,math,AIME 2025,45.2,reasoning mode,https://huggingface.co/LGAI-EXAONE/EXAONE-4.0-1.2B
+LGAI-EXAONE/EXAONE-4.0-1.2B,math,HMMT Feb 2025,34.0,reasoning mode,https://huggingface.co/LGAI-EXAONE/EXAONE-4.0-1.2B
+LGAI-EXAONE/EXAONE-4.0-1.2B,coding,LiveCodeBench v5,44.6,reasoning mode,https://huggingface.co/LGAI-EXAONE/EXAONE-4.0-1.2B
+LGAI-EXAONE/EXAONE-4.0-1.2B,coding,LiveCodeBench v6,45.3,reasoning mode,https://huggingface.co/LGAI-EXAONE/EXAONE-4.0-1.2B
+LGAI-EXAONE/EXAONE-4.0-1.2B,knowledge,MMLU-Pro,52.0,non-reasoning mode,https://huggingface.co/LGAI-EXAONE/EXAONE-4.0-1.2B
+LGAI-EXAONE/EXAONE-4.0-1.2B,knowledge,GPQA-Diamond,40.1,non-reasoning mode,https://huggingface.co/LGAI-EXAONE/EXAONE-4.0-1.2B
+LGAI-EXAONE/EXAONE-4.0-1.2B,math,AIME 2025,23.5,non-reasoning mode,https://huggingface.co/LGAI-EXAONE/EXAONE-4.0-1.2B
+LGAI-EXAONE/EXAONE-4.0-1.2B,math,HMMT Feb 2025,13.0,non-reasoning mode,https://huggingface.co/LGAI-EXAONE/EXAONE-4.0-1.2B
+LGAI-EXAONE/EXAONE-4.0-1.2B,coding,LiveCodeBench v5,26.4,non-reasoning mode,https://huggingface.co/LGAI-EXAONE/EXAONE-4.0-1.2B
+LGAI-EXAONE/EXAONE-4.0-1.2B,coding,LiveCodeBench v6,30.1,non-reasoning mode,https://huggingface.co/LGAI-EXAONE/EXAONE-4.0-1.2B
+upstage/Solar-Open2-250B,knowledge,MMLU-Pro,86.2,,https://huggingface.co/upstage/Solar-Open2-250B
+upstage/Solar-Open2-250B,knowledge,GPQA-Diamond,86.3,,https://huggingface.co/upstage/Solar-Open2-250B
+upstage/Solar-Open2-250B,knowledge,HLE (w/o tools),28.8,,https://huggingface.co/upstage/Solar-Open2-250B
+upstage/Solar-Open2-250B,coding,LiveCodeBench (v6),92.4,,https://huggingface.co/upstage/Solar-Open2-250B
+upstage/Solar-Open2-250B,math,HMMT2602,93.9,,https://huggingface.co/upstage/Solar-Open2-250B
+upstage/Solar-Open2-250B,math,AIME2026,95.7,,https://huggingface.co/upstage/Solar-Open2-250B
+upstage/Solar-Open2-250B,coding,SWE-Bench Verified,70.4,,https://huggingface.co/upstage/Solar-Open2-250B
+upstage/Solar-Open2-250B,agents,Terminal Bench Hard,28.3,,https://huggingface.co/upstage/Solar-Open2-250B
+kakaocorp/kanana-2-30b-a3b-instruct-2601,knowledge,GPQA Diamond,52.53,pass@1,https://huggingface.co/kakaocorp/kanana-2-30b-a3b-instruct-2601
+kakaocorp/kanana-2-3b-instruct,math,MATH-500,61.20,pass@1,https://huggingface.co/kakaocorp/kanana-2-3b-instruct
+kakaocorp/kanana-2-1.3b-instruct,math,MATH-500,61.40,pass@1,https://huggingface.co/kakaocorp/kanana-2-1.3b-instruct
+skt/A.X-K2,math,AIME26,97.1,Thinking Mode,https://huggingface.co/skt/A.X-K2
+skt/A.X-K2,coding,LiveCodeBench v6 (Feb–May),84.0,Thinking Mode,https://huggingface.co/skt/A.X-K2
+skt/A.X-K2,agents,Terminal Bench v2.1,36.0,Thinking Mode,https://huggingface.co/skt/A.X-K2
+skt/A.X-K2,knowledge,Humanity’s Last Exam,27.8,Thinking Mode,https://huggingface.co/skt/A.X-K2
+skt/A.X-K2,knowledge,GPQA Diamond,85.6,Thinking Mode,https://huggingface.co/skt/A.X-K2
+skt/A.X-K2,agents,τ²-Bench (Telecom),98.0,Thinking Mode,https://huggingface.co/skt/A.X-K2
+skt/A.X-K2,agents,BrowseComp (≤10 searches),9.3,Thinking Mode,https://huggingface.co/skt/A.X-K2
+Aleph-Alpha/Bienenelfe-1.1,knowledge,GPQA Diamond (EN),87.1,,https://huggingface.co/Aleph-Alpha/Bienenelfe-1.1
+Aleph-Alpha/Bienenelfe-1.1,math,AIME 2025 (EN),98.3,,https://huggingface.co/Aleph-Alpha/Bienenelfe-1.1
+Aleph-Alpha/Bienenelfe-1.1,math,AIME 2026 (EN),95.8,,https://huggingface.co/Aleph-Alpha/Bienenelfe-1.1
+Aleph-Alpha/Bienenelfe-1.1,agents,Tau2-Bench (Telecom),93.0,,https://huggingface.co/Aleph-Alpha/Bienenelfe-1.1
+Aleph-Alpha/Bienenelfe-1.1,agents,Tau2-Bench (Retail),70.8,,https://huggingface.co/Aleph-Alpha/Bienenelfe-1.1
+Aleph-Alpha/Bienenelfe-1.1,agents,Tau2-Bench (Airline),76.0,,https://huggingface.co/Aleph-Alpha/Bienenelfe-1.1
+Aleph-Alpha/Bienenelfe-1.1,agents,BrowseComp,34.8,,https://huggingface.co/Aleph-Alpha/Bienenelfe-1.1
+Aleph-Alpha/Bienenelfe-1.1,agents,TerminalBench 2.1,35.6,,https://huggingface.co/Aleph-Alpha/Bienenelfe-1.1
+Aleph-Alpha/Bienenelfe-1.1,coding,LiveCodeBench v6,93.0,,https://huggingface.co/Aleph-Alpha/Bienenelfe-1.1
+Aleph-Alpha/Bienenelfe-1.1,coding,SWE-Bench Verified,70.4,,https://huggingface.co/Aleph-Alpha/Bienenelfe-1.1
+Aleph-Alpha/Bienenelfe-1.1,knowledge,MMLU-Pro (EN),59.3,base model (pre-training eval),https://huggingface.co/Aleph-Alpha/Bienenelfe-1.1
+Aleph-Alpha/Bienenelfe-Mini,knowledge,GPQA Diamond (EN),73.9,,https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini
+Aleph-Alpha/Bienenelfe-Mini,math,AIME 2025 (EN),82.1,,https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini
+Aleph-Alpha/Bienenelfe-Mini,math,AIME 2026 (EN),86.9,,https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini
+Aleph-Alpha/Bienenelfe-Mini,agents,Tau2-Bench (Telecom),82.5,,https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini
+Aleph-Alpha/Bienenelfe-Mini,agents,Tau2-Bench (Retail),64.6,,https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini
+Aleph-Alpha/Bienenelfe-Mini,agents,Tau2-Bench (Airline),63.3,,https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini
+Aleph-Alpha/Bienenelfe-Mini,agents,BrowseComp,20.0,,https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini
+Aleph-Alpha/Bienenelfe-Mini,agents,TerminalBench 2.1,18.0,,https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini
+Aleph-Alpha/Bienenelfe-Mini,coding,LiveCodeBench v6,76.5,,https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini
+Aleph-Alpha/Bienenelfe-Mini,coding,SWE-Bench Verified,57.8,,https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini
+Aleph-Alpha/Bienenelfe-Mini,knowledge,MMLU-Pro (EN),47.7,base model (pre-training eval),https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini
+Motif-Technologies/Motif-3,agents,τ²-Bench Telecom,94.7,,https://huggingface.co/Motif-Technologies/Motif-3
+Motif-Technologies/Motif-3,coding,SWE-Bench Verified,76.2,,https://huggingface.co/Motif-Technologies/Motif-3
+Motif-Technologies/Motif-3,agents,Terminal-Bench 2.1,74.9,,https://huggingface.co/Motif-Technologies/Motif-3
+Motif-Technologies/Motif-3,knowledge,GPQA Diamond,83.4,,https://huggingface.co/Motif-Technologies/Motif-3
+Motif-Technologies/Motif-3,knowledge,HLE,37.0,,https://huggingface.co/Motif-Technologies/Motif-3
+trillionlabs/Gravity-16B-A3B-Preview,math,MATH500,88.6,acc,https://huggingface.co/trillionlabs/Gravity-16B-A3B-Preview
+trillionlabs/Gravity-16B-A3B-Preview,coding,LiveCodeBench V6,41.0,pass@1,https://huggingface.co/trillionlabs/Gravity-16B-A3B-Preview
+trillionlabs/Gravity-16B-A3B-Preview,knowledge,MMLU-Pro,71.5,acc,https://huggingface.co/trillionlabs/Gravity-16B-A3B-Preview
+trillionlabs/Gravity-16B-A3B-Preview,knowledge,GPQA Diamond,55.1,acc,https://huggingface.co/trillionlabs/Gravity-16B-A3B-Preview
+trillionlabs/Gravity-16B-A3B-Preview,agents,Tau^2 (Telecom),71.93,pass@1,https://huggingface.co/trillionlabs/Gravity-16B-A3B-Preview
+trillionlabs/Gravity-16B-A3B-Preview,agents,Terminal Bench,21.25,pass@1,https://huggingface.co/trillionlabs/Gravity-16B-A3B-Preview
+trillionlabs/Tri-21B-Think,knowledge,GPQA-Diamond,62.6,,https://huggingface.co/trillionlabs/Tri-21B-Think
+trillionlabs/Tri-21B-Think,math,AIME 2026,56.67,,https://huggingface.co/trillionlabs/Tri-21B-Think
+trillionlabs/Tri-21B-Think,knowledge,MMLU-Pro,74.3,,https://huggingface.co/trillionlabs/Tri-21B-Think
+trillionlabs/Tri-21B-Think,knowledge,HLE,5.52,,https://huggingface.co/trillionlabs/Tri-21B-Think
+trillionlabs/Tri-21B-Think,coding,LiveCodeBench v6,53.7,,https://huggingface.co/trillionlabs/Tri-21B-Think
+trillionlabs/Tri-21B-Think,agents,TAU2-Bench (Telecom),81,,https://huggingface.co/trillionlabs/Tri-21B-Think
+NC-AI-consortium-VAETKI/VAETKI,knowledge,MMLU-Pro,71.0,,https://huggingface.co/NC-AI-consortium-VAETKI/VAETKI
+NC-AI-consortium-VAETKI/VAETKI,knowledge,GPQA-Diamond,53.2,,https://huggingface.co/NC-AI-consortium-VAETKI/VAETKI
+NC-AI-consortium-VAETKI/VAETKI,knowledge,HLE (text only),5.9,,https://huggingface.co/NC-AI-consortium-VAETKI/VAETKI
+ai-sage/GigaChat4-708B-A41B,coding,LiveCodeBench v6,88.82,reasoning,https://huggingface.co/ai-sage/GigaChat4-708B-A41B
+ai-sage/GigaChat4-708B-A41B,coding,SWE-bench Verified (7-hour timeout),80.89,reasoning,https://huggingface.co/ai-sage/GigaChat4-708B-A41B
+ai-sage/GigaChat4-708B-A41B,agents,Terminal-Bench 2.0 (7-hour timeout),71.26,reasoning,https://huggingface.co/ai-sage/GigaChat4-708B-A41B
+ai-sage/GigaChat4-708B-A41B,agents,Terminal-Bench 2.1 (7-hour timeout),69.66,reasoning,https://huggingface.co/ai-sage/GigaChat4-708B-A41B
+ai-sage/GigaChat4-708B-A41B,knowledge,GPQA Diamond,82.83,reasoning,https://huggingface.co/ai-sage/GigaChat4-708B-A41B
+ai-sage/GigaChat4-708B-A41B,math,HMMT (pass@8),98.33,reasoning,https://huggingface.co/ai-sage/GigaChat4-708B-A41B
+ai-sage/GigaChat4-708B-A41B,math,HMMT (mean@8),93.75,reasoning,https://huggingface.co/ai-sage/GigaChat4-708B-A41B
+ai-sage/GigaChat4-708B-A41B,math,AIME 2025 (pass@8),96.67,reasoning,https://huggingface.co/ai-sage/GigaChat4-708B-A41B
+ai-sage/GigaChat4-708B-A41B,math,AIME 2025 (mean@8),93.33,reasoning,https://huggingface.co/ai-sage/GigaChat4-708B-A41B
+ai-sage/GigaChat4-708B-A41B,math,AIME 2026 (pass@8),96.67,reasoning,https://huggingface.co/ai-sage/GigaChat4-708B-A41B
+ai-sage/GigaChat4-708B-A41B,math,AIME 2026 (mean@8),95.00,reasoning,https://huggingface.co/ai-sage/GigaChat4-708B-A41B
+ai-sage/GigaChat4-708B-A41B,knowledge,"HLE (text only, without tools)",23.91,reasoning,https://huggingface.co/ai-sage/GigaChat4-708B-A41B
+ai-sage/GigaChat4-708B-A41B,agents,τ²-Bench (mean@3),83.31,reasoning,https://huggingface.co/ai-sage/GigaChat4-708B-A41B
+ai-sage/GigaChat4-708B-A41B,coding,LiveCodeBench v6,78.77,instant,https://huggingface.co/ai-sage/GigaChat4-708B-A41B
+ai-sage/GigaChat4-708B-A41B,coding,SWE-bench Verified (7-hour timeout),80.82,instant,https://huggingface.co/ai-sage/GigaChat4-708B-A41B
+ai-sage/GigaChat4-708B-A41B,agents,Terminal-Bench 2.0 (7-hour timeout),60.47,instant,https://huggingface.co/ai-sage/GigaChat4-708B-A41B
+ai-sage/GigaChat4-708B-A41B,agents,Terminal-Bench 2.1 (7-hour timeout),66.29,instant,https://huggingface.co/ai-sage/GigaChat4-708B-A41B
+ai-sage/GigaChat4-708B-A41B,knowledge,GPQA Diamond,70.20,instant,https://huggingface.co/ai-sage/GigaChat4-708B-A41B
+ai-sage/GigaChat4-708B-A41B,math,HMMT (pass@8),86.67,instant,https://huggingface.co/ai-sage/GigaChat4-708B-A41B
+ai-sage/GigaChat4-708B-A41B,math,HMMT (mean@8),63.75,instant,https://huggingface.co/ai-sage/GigaChat4-708B-A41B
+ai-sage/GigaChat4-708B-A41B,math,AIME 2025 (pass@8),93.33,instant,https://huggingface.co/ai-sage/GigaChat4-708B-A41B
+ai-sage/GigaChat4-708B-A41B,math,AIME 2025 (mean@8),68.75,instant,https://huggingface.co/ai-sage/GigaChat4-708B-A41B
+ai-sage/GigaChat4-708B-A41B,math,AIME 2026 (pass@8),96.67,instant,https://huggingface.co/ai-sage/GigaChat4-708B-A41B
+ai-sage/GigaChat4-708B-A41B,math,AIME 2026 (mean@8),80.83,instant,https://huggingface.co/ai-sage/GigaChat4-708B-A41B
+ai-sage/GigaChat4-708B-A41B,knowledge,"Humanity's Last Exam (text only, without tools)",8.20,instant,https://huggingface.co/ai-sage/GigaChat4-708B-A41B
+ai-sage/GigaChat4-708B-A41B,agents,τ²-Bench (mean@3),66.75,instant,https://huggingface.co/ai-sage/GigaChat4-708B-A41B
+ai-sage/GigaChat4-37B-A4B,coding,LiveCodeBench v6,85.00,reasoning,https://huggingface.co/ai-sage/GigaChat4-37B-A4B
+ai-sage/GigaChat4-37B-A4B,coding,SWE-bench Verified,70.80,reasoning,https://huggingface.co/ai-sage/GigaChat4-37B-A4B
+ai-sage/GigaChat4-37B-A4B,agents,Terminal-Bench 2.0,38.20,reasoning,https://huggingface.co/ai-sage/GigaChat4-37B-A4B
+ai-sage/GigaChat4-37B-A4B,agents,Terminal-Bench 2.1,39.33,reasoning,https://huggingface.co/ai-sage/GigaChat4-37B-A4B
+ai-sage/GigaChat4-37B-A4B,knowledge,GPQA Diamond,70.00,reasoning,https://huggingface.co/ai-sage/GigaChat4-37B-A4B
+ai-sage/GigaChat4-37B-A4B,math,HMMT (pass@8),95.00,reasoning,https://huggingface.co/ai-sage/GigaChat4-37B-A4B
+ai-sage/GigaChat4-37B-A4B,math,HMMT (mean@8),87.00,reasoning,https://huggingface.co/ai-sage/GigaChat4-37B-A4B
+ai-sage/GigaChat4-37B-A4B,math,AIME 2025 (pass@8),93.00,reasoning,https://huggingface.co/ai-sage/GigaChat4-37B-A4B
+ai-sage/GigaChat4-37B-A4B,math,AIME 2025 (mean@8),88.00,reasoning,https://huggingface.co/ai-sage/GigaChat4-37B-A4B
+ai-sage/GigaChat4-37B-A4B,math,AIME 2026 (pass@8),93.00,reasoning,https://huggingface.co/ai-sage/GigaChat4-37B-A4B
+ai-sage/GigaChat4-37B-A4B,math,AIME 2026 (mean@8),92.00,reasoning,https://huggingface.co/ai-sage/GigaChat4-37B-A4B
+ai-sage/GigaChat4-37B-A4B,knowledge,HLE (text only),9.00,reasoning,https://huggingface.co/ai-sage/GigaChat4-37B-A4B
+ai-sage/GigaChat4-37B-A4B,agents,τ²-Bench (mean@3),73.00,reasoning,https://huggingface.co/ai-sage/GigaChat4-37B-A4B
+ai-sage/GigaChat4-37B-A4B,coding,LiveCodeBench v6,52.00,instant,https://huggingface.co/ai-sage/GigaChat4-37B-A4B
+ai-sage/GigaChat4-37B-A4B,coding,SWE-bench Verified,70.80,instant,https://huggingface.co/ai-sage/GigaChat4-37B-A4B
+ai-sage/GigaChat4-37B-A4B,agents,Terminal-Bench 2.0,38.20,instant,https://huggingface.co/ai-sage/GigaChat4-37B-A4B
+ai-sage/GigaChat4-37B-A4B,agents,Terminal-Bench 2.1,39.33,instant,https://huggingface.co/ai-sage/GigaChat4-37B-A4B
+ai-sage/GigaChat4-37B-A4B,knowledge,GPQA Diamond,55.00,instant,https://huggingface.co/ai-sage/GigaChat4-37B-A4B
+ai-sage/GigaChat4-37B-A4B,math,HMMT (pass@8),67.00,instant,https://huggingface.co/ai-sage/GigaChat4-37B-A4B
+ai-sage/GigaChat4-37B-A4B,math,AIME 2025 (pass@8),73.00,instant,https://huggingface.co/ai-sage/GigaChat4-37B-A4B
+ai-sage/GigaChat4-37B-A4B,math,AIME 2025 (mean@8),39.00,instant,https://huggingface.co/ai-sage/GigaChat4-37B-A4B
+ai-sage/GigaChat4-37B-A4B,math,AIME 2026 (pass@8),80.00,instant,https://huggingface.co/ai-sage/GigaChat4-37B-A4B
+ai-sage/GigaChat4-37B-A4B,math,AIME 2026 (mean@8),57.00,instant,https://huggingface.co/ai-sage/GigaChat4-37B-A4B
+ai-sage/GigaChat4-37B-A4B,knowledge,HLE (text only),4.00,instant,https://huggingface.co/ai-sage/GigaChat4-37B-A4B
+ai-sage/GigaChat4-37B-A4B,agents,τ²-Bench (mean@3),60.00,instant,https://huggingface.co/ai-sage/GigaChat4-37B-A4B
+yandex/AliceAI-Foundation-80B-A3B-Base,knowledge,MMLU-Pro,66.8,CoT 5-shot,https://huggingface.co/yandex/AliceAI-Foundation-80B-A3B-Base
+yandex/AliceAI-Foundation-80B-A3B-Base,math,MATH-500,91.1,5-shot,https://huggingface.co/yandex/AliceAI-Foundation-80B-A3B-Base
+yandex/AliceAI-Foundation-80B-A3B-Base,coding,LiveCodeBench v5-6,50.5,CoT 1-shot pass@1,https://huggingface.co/yandex/AliceAI-Foundation-80B-A3B-Base
+yandex/AliceAI-Foundation-80B-A3B-Base,math,AIME 2026,96.7,pass@32 0-shot,https://huggingface.co/yandex/AliceAI-Foundation-80B-A3B-Base
+yandex/AliceAI-Foundation-80B-A3B-Base,math,HMMT 2026 Feb,96.9,pass@32 0-shot,https://huggingface.co/yandex/AliceAI-Foundation-80B-A3B-Base
+yandex/AliceAI-Foundation-80B-A3B-Base,coding,LiveCodeBench v5-6,60.4,pass@1 0-shot,https://huggingface.co/yandex/AliceAI-Foundation-80B-A3B-Base
+yandex/AliceAI-Foundation-80B-A3B-Base,coding,LiveCodeBench v5-6,82.9,pass@8 0-shot,https://huggingface.co/yandex/AliceAI-Foundation-80B-A3B-Base
+sapienzanlp/MinervaE-20B-A3B-Instruct,knowledge,MMLU-Pro,26.1,English evaluation,https://huggingface.co/sapienzanlp/MinervaE-20B-A3B-Instruct
+swiss-ai/Apertus-v1.5-70B,knowledge,MMLU-Pro,56.9,thinking disabled; +DPO column = this model,https://huggingface.co/swiss-ai/Apertus-v1.5-70B-RL
+swiss-ai/Apertus-v1.5-70B,math,MATH-500,63.2,thinking disabled; +DPO column = this model,https://huggingface.co/swiss-ai/Apertus-v1.5-70B-RL
+swiss-ai/Apertus-v1.5-70B,math,MATH-500,74.0,thinking enabled; +DPO column = this model,https://huggingface.co/swiss-ai/Apertus-v1.5-70B-RL
+swiss-ai/Apertus-v1.5-70B,math,AIME 25,30.0,thinking enabled; +DPO column = this model,https://huggingface.co/swiss-ai/Apertus-v1.5-70B-RL
+swiss-ai/Apertus-v1.5-8B,knowledge,MMLU-Pro,49.2,thinking disabled; +SDPO column = this model,https://huggingface.co/swiss-ai/Apertus-v1.5-8B-RL
+swiss-ai/Apertus-v1.5-8B,math,MATH-500,50.2,thinking disabled; +SDPO column = this model,https://huggingface.co/swiss-ai/Apertus-v1.5-8B-RL
+swiss-ai/Apertus-v1.5-8B,math,MATH-500,69.6,thinking enabled; +SDPO column = this model,https://huggingface.co/swiss-ai/Apertus-v1.5-8B-RL
+swiss-ai/Apertus-v1.5-8B,math,AIME 25,20.0,thinking enabled; +SDPO column = this model,https://huggingface.co/swiss-ai/Apertus-v1.5-8B-RL

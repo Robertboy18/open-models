@@ -1,0 +1,181 @@
+hf_id,source,metric,value,as_of,url
+deepseek-ai/DeepSeek-V4-Pro-0813,LMArena,Text arena score,1464,2026-12-18,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/text_style_control/latest
+deepseek-ai/DeepSeek-V4-Pro-0813,LMArena,Text arena rank,66,2026-12-18,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/text_style_control/latest
+deepseek-ai/DeepSeek-V4-Pro-0813,Epoch AI,Epoch Capabilities Index,155.89,2026-12-19,https://epoch.ai/eci
+deepseek-ai/DeepSeek-V4-Pro-0813,Epoch AI,GPQA Diamond,91.7%,2026-12-19,https://epoch.ai/benchmarks/gpqa-diamond
+deepseek-ai/DeepSeek-V4-Pro-0813,Epoch AI,OTIS Mock AIME 2024-2025,98.6%,2026-12-19,https://epoch.ai/benchmarks/otis-mock-aime-2024-2025
+deepseek-ai/DeepSeek-V4-Pro-0813,Epoch AI,FrontierMath Tiers 1-3,64.6%,2026-12-19,https://epoch.ai/benchmarks/frontiermath-tiers-1-3-v2
+deepseek-ai/DeepSeek-V4-Pro-0813,Epoch AI,FrontierMath Tier 4,26.8%,2026-12-19,https://epoch.ai/benchmarks/frontiermath-tier-4-v2
+deepseek-ai/DeepSeek-V4-Pro-0813,Epoch AI,SimpleQA Verified,52.9%,2026-12-19,https://epoch.ai/benchmarks/simple-qa-verified
+Qwen/Qwen4-35B-A3B,Epoch AI,Epoch Capabilities Index,151.28,2026-12-19,https://epoch.ai/eci
+Qwen/Qwen4-35B-A3B,Epoch AI,GPQA Diamond,88.0%,2026-12-19,https://epoch.ai/benchmarks/gpqa-diamond
+Qwen/Qwen4-35B-A3B,Epoch AI,OTIS Mock AIME 2024-2025,96.7%,2026-12-19,https://epoch.ai/benchmarks/otis-mock-aime-2024-2025
+Qwen/Qwen4-35B-A3B,Epoch AI,FrontierMath Tiers 1-3,49.5%,2026-12-19,https://epoch.ai/benchmarks/frontiermath-tiers-1-3-v2
+Qwen/Qwen4-35B-A3B,Epoch AI,FrontierMath Tier 4,14.6%,2026-12-19,https://epoch.ai/benchmarks/frontiermath-tier-4-v2
+Qwen/Qwen4-35B-A3B,Epoch AI,SimpleQA Verified,12.9%,2026-12-19,https://epoch.ai/benchmarks/simple-qa-verified
+Qwen/Qwen3.8-27B,LMArena,Text arena score,1435,2026-12-18,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/text_style_control/latest
+Qwen/Qwen3.8-27B,LMArena,Text arena rank,117,2026-12-18,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/text_style_control/latest
+Qwen/Qwen3.8-27B,Epoch AI,Epoch Capabilities Index,151.43,2026-12-19,https://epoch.ai/eci
+Qwen/Qwen3.8-27B,Epoch AI,GPQA Diamond,89.2%,2026-12-19,https://epoch.ai/benchmarks/gpqa-diamond
+Qwen/Qwen3.8-27B,Epoch AI,OTIS Mock AIME 2024-2025,88.3%,2026-12-19,https://epoch.ai/benchmarks/otis-mock-aime-2024-2025
+Qwen/Qwen3.8-27B,Epoch AI,SimpleQA Verified,9.7%,2026-12-19,https://epoch.ai/benchmarks/simple-qa-verified
+Qwen/Qwen3.5-397B-A17B,LMArena,Text arena score,1441,2026-12-18,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/text_style_control/latest
+Qwen/Qwen3.5-397B-A17B,LMArena,Text arena rank,106,2026-12-18,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/text_style_control/latest
+Qwen/Qwen3.5-397B-A17B,Epoch AI,Epoch Capabilities Index,147.9,2026-12-19,https://epoch.ai/eci
+Qwen/Qwen3.5-397B-A17B,Epoch AI,GPQA Diamond,85.9%,2026-12-19,https://epoch.ai/benchmarks/gpqa-diamond
+Qwen/Qwen3.5-397B-A17B,Epoch AI,OTIS Mock AIME 2024-2025,88.9%,2026-12-19,https://epoch.ai/benchmarks/otis-mock-aime-2024-2025
+Qwen/Qwen3.5-397B-A17B,Epoch AI,FrontierMath Tiers 1-3,29.5%,2026-12-19,https://epoch.ai/benchmarks/frontiermath-tiers-1-3-v2
+Qwen/Qwen3.5-122B-A10B,LMArena,Text arena score,1417,2026-12-18,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/text_style_control/latest
+Qwen/Qwen3.5-122B-A10B,LMArena,Text arena rank,149,2026-12-18,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/text_style_control/latest
+Qwen/Qwen3.5-9B,Epoch AI,Epoch Capabilities Index,139.66,2026-12-19,https://epoch.ai/eci
+Qwen/Qwen3.5-9B,Epoch AI,GPQA Diamond,79.0%,2026-12-19,https://epoch.ai/benchmarks/gpqa-diamond
+Qwen/Qwen3.5-9B,Epoch AI,OTIS Mock AIME 2024-2025,42.8%,2026-12-19,https://epoch.ai/benchmarks/otis-mock-aime-2024-2025
+Qwen/Qwen3.5-4B,Epoch AI,OTIS Mock AIME 2024-2025,55.8%,2026-12-19,https://epoch.ai/benchmarks/otis-mock-aime-2024-2025
+moonshotai/Kimi-K3.1-Pro,LMArena,Text arena score,1485,2026-12-18,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/text_style_control/latest
+moonshotai/Kimi-K3.1-Pro,LMArena,Text arena rank,28,2026-12-18,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/text_style_control/latest
+moonshotai/Kimi-K3.1-Pro,Epoch AI,Epoch Capabilities Index,161.1,2026-12-19,https://epoch.ai/eci
+moonshotai/Kimi-K3.1-Pro,Epoch AI,GPQA Diamond,94.2%,2026-12-19,https://epoch.ai/benchmarks/gpqa-diamond
+moonshotai/Kimi-K3.1-Pro,Epoch AI,OTIS Mock AIME 2024-2025,100.0%,2026-12-19,https://epoch.ai/benchmarks/otis-mock-aime-2024-2025
+moonshotai/Kimi-K3.1-Pro,Epoch AI,FrontierMath Tiers 1-3,78.2%,2026-12-19,https://epoch.ai/benchmarks/frontiermath-tiers-1-3-v2
+moonshotai/Kimi-K3.1-Pro,Epoch AI,FrontierMath Tier 4,65.9%,2026-12-19,https://epoch.ai/benchmarks/frontiermath-tier-4-v2
+moonshotai/Kimi-K3.1-Pro,Epoch AI,SimpleQA Verified,62.2%,2026-12-19,https://epoch.ai/benchmarks/simple-qa-verified
+moonshotai/Kimi-K2.7-Code,Epoch AI,Epoch Capabilities Index,151.2,2026-12-19,https://epoch.ai/eci
+moonshotai/Kimi-K2.7-Code,Epoch AI,GPQA Diamond,87.9%,2026-12-19,https://epoch.ai/benchmarks/gpqa-diamond
+moonshotai/Kimi-K2.7-Code,Epoch AI,OTIS Mock AIME 2024-2025,95.6%,2026-12-19,https://epoch.ai/benchmarks/otis-mock-aime-2024-2025
+moonshotai/Kimi-K2.7-Code,Epoch AI,FrontierMath Tiers 1-3,54.0%,2026-12-19,https://epoch.ai/benchmarks/frontiermath-tiers-1-3-v2
+moonshotai/Kimi-K2.7-Code,Epoch AI,FrontierMath Tier 4,12.2%,2026-12-19,https://epoch.ai/benchmarks/frontiermath-tier-4-v2
+moonshotai/Kimi-K2.7-Code,Epoch AI,SimpleQA Verified,36.5%,2026-12-19,https://epoch.ai/benchmarks/simple-qa-verified
+zai-org/GLM-5.3,LMArena,Text arena score,1482,2026-12-18,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/text_style_control/latest
+zai-org/GLM-5.3,LMArena,Text arena rank,31,2026-12-18,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/text_style_control/latest
+zai-org/GLM-5.3,Epoch AI,Epoch Capabilities Index,157.06,2026-12-19,https://epoch.ai/eci
+zai-org/GLM-5.3,Epoch AI,GPQA Diamond,90.9%,2026-12-19,https://epoch.ai/benchmarks/gpqa-diamond
+zai-org/GLM-5.3,Epoch AI,OTIS Mock AIME 2024-2025,91.1%,2026-12-19,https://epoch.ai/benchmarks/otis-mock-aime-2024-2025
+zai-org/GLM-5.3,Epoch AI,FrontierMath Tiers 1-3,68.8%,2026-12-19,https://epoch.ai/benchmarks/frontiermath-tiers-1-3-v2
+zai-org/GLM-5.3,Epoch AI,FrontierMath Tier 4,29.3%,2026-12-19,https://epoch.ai/benchmarks/frontiermath-tier-4-v2
+zai-org/GLM-5.3,Epoch AI,SimpleQA Verified,41.0%,2026-12-19,https://epoch.ai/benchmarks/simple-qa-verified
+zai-org/GLM-5.3-Flash,LMArena,Text arena score,1474,2026-12-18,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/text_style_control/latest
+zai-org/GLM-5.3-Flash,LMArena,Text arena rank,47,2026-12-18,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/text_style_control/latest
+zai-org/GLM-5.3-Flash,Epoch AI,Epoch Capabilities Index,153.66,2026-12-19,https://epoch.ai/eci
+zai-org/GLM-5.3-Flash,Epoch AI,GPQA Diamond,90.2%,2026-12-19,https://epoch.ai/benchmarks/gpqa-diamond
+zai-org/GLM-5.3-Flash,Epoch AI,OTIS Mock AIME 2024-2025,93.9%,2026-12-19,https://epoch.ai/benchmarks/otis-mock-aime-2024-2025
+zai-org/GLM-5.3-Flash,Epoch AI,FrontierMath Tiers 1-3,55.8%,2026-12-19,https://epoch.ai/benchmarks/frontiermath-tiers-1-3-v2
+zai-org/GLM-5.3-Flash,Epoch AI,FrontierMath Tier 4,17.1%,2026-12-19,https://epoch.ai/benchmarks/frontiermath-tier-4-v2
+zai-org/GLM-4.7-Flash,LMArena,Text arena score,1365,2026-12-18,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/text_style_control/latest
+zai-org/GLM-4.7-Flash,LMArena,Text arena rank,216,2026-12-18,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/text_style_control/latest
+zai-org/GLM-4.7-Flash,Epoch AI,GPQA Diamond,60.5%,2026-12-19,https://epoch.ai/benchmarks/gpqa-diamond
+zai-org/GLM-4.7-Flash,Epoch AI,OTIS Mock AIME 2024-2025,58.3%,2026-12-19,https://epoch.ai/benchmarks/otis-mock-aime-2024-2025
+MiniMaxAI/MiniMax-M2.7,LMArena,Text arena score,1415,2026-12-18,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/text_style_control/latest
+MiniMaxAI/MiniMax-M2.7,LMArena,Text arena rank,153,2026-12-18,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/text_style_control/latest
+tencent/Hy4,Epoch AI,Epoch Capabilities Index,160.77,2026-12-19,https://epoch.ai/eci
+tencent/Hy4,Epoch AI,GPQA Diamond,91.3%,2026-12-19,https://epoch.ai/benchmarks/gpqa-diamond
+tencent/Hy4,Epoch AI,OTIS Mock AIME 2024-2025,100.0%,2026-12-19,https://epoch.ai/benchmarks/otis-mock-aime-2024-2025
+tencent/Hy4,Epoch AI,FrontierMath Tiers 1-3,83.2%,2026-12-19,https://epoch.ai/benchmarks/frontiermath-tiers-1-3-v2
+tencent/Hy4,Epoch AI,FrontierMath Tier 4,63.4%,2026-12-19,https://epoch.ai/benchmarks/frontiermath-tier-4-v2
+tencent/Hy4,Epoch AI,SimpleQA Verified,61.3%,2026-12-19,https://epoch.ai/benchmarks/simple-qa-verified
+tencent/Hy3,LMArena,Text arena score,1457,2026-12-18,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/text_style_control/latest
+tencent/Hy3,LMArena,Text arena rank,77,2026-12-18,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/text_style_control/latest
+stepfun-ai/Step-5-Preview,LMArena,Text arena score,1448,2026-12-18,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/text_style_control/latest
+stepfun-ai/Step-5-Preview,LMArena,Text arena rank,95,2026-12-18,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/text_style_control/latest
+ByteDance-Seed/Seed-OSS-36B-Instruct,Epoch AI,GPQA Diamond,71.5%,2026-12-19,https://epoch.ai/benchmarks/gpqa-diamond
+ByteDance-Seed/Seed-OSS-36B-Instruct,Epoch AI,OTIS Mock AIME 2024-2025,67.5%,2026-12-19,https://epoch.ai/benchmarks/otis-mock-aime-2024-2025
+01-ai/Yi-1.5-34B-Chat,LMArena,Text arena score,1213,2026-12-18,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/text_style_control/latest
+01-ai/Yi-1.5-34B-Chat,LMArena,Text arena rank,357,2026-12-18,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/text_style_control/latest
+01-ai/Yi-1.5-34B-Chat,Epoch AI,GPQA Diamond,32.0%,2026-12-19,https://epoch.ai/benchmarks/gpqa-diamond
+01-ai/Yi-1.5-34B-Chat,Epoch AI,MATH Level 5,25.5%,2026-12-19,https://epoch.ai/benchmarks/math-level-5
+meta-models/Muse-Spark-Open-816B-A42B,Epoch AI,Epoch Capabilities Index,155.57,2026-12-19,https://epoch.ai/eci
+meta-models/Muse-Spark-Open-816B-A42B,Epoch AI,GPQA Diamond,88.6%,2026-12-19,https://epoch.ai/benchmarks/gpqa-diamond
+meta-models/Muse-Spark-Open-816B-A42B,Epoch AI,OTIS Mock AIME 2024-2025,98.1%,2026-12-19,https://epoch.ai/benchmarks/otis-mock-aime-2024-2025
+meta-models/Muse-Spark-Open-816B-A42B,Epoch AI,FrontierMath Tiers 1-3,69.8%,2026-12-19,https://epoch.ai/benchmarks/frontiermath-tiers-1-3-v2
+meta-models/Muse-Spark-Open-816B-A42B,Epoch AI,FrontierMath Tier 4,31.7%,2026-12-19,https://epoch.ai/benchmarks/frontiermath-tier-4-v2
+meta-models/Muse-Spark-Open-816B-A42B,Epoch AI,SimpleQA Verified,56.6%,2026-12-19,https://epoch.ai/benchmarks/simple-qa-verified
+openai/gpt-oss-120b,LMArena,Text arena score,1352,2026-12-18,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/text_style_control/latest
+openai/gpt-oss-120b,LMArena,Text arena rank,230,2026-12-18,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/text_style_control/latest
+openai/gpt-oss-120b,Epoch AI,Epoch Capabilities Index,140.32,2026-12-19,https://epoch.ai/eci
+openai/gpt-oss-120b,Epoch AI,GPQA Diamond,75.8%,2026-12-19,https://epoch.ai/benchmarks/gpqa-diamond
+openai/gpt-oss-120b,Epoch AI,OTIS Mock AIME 2024-2025,88.9%,2026-12-19,https://epoch.ai/benchmarks/otis-mock-aime-2024-2025
+openai/gpt-oss-20b,LMArena,Text arena score,1317,2026-12-18,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/text_style_control/latest
+openai/gpt-oss-20b,LMArena,Text arena rank,282,2026-12-18,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/text_style_control/latest
+openai/gpt-oss-20b,Epoch AI,Epoch Capabilities Index,135.15,2026-12-19,https://epoch.ai/eci
+openai/gpt-oss-20b,Epoch AI,GPQA Diamond,46.0%,2026-12-19,https://epoch.ai/benchmarks/gpqa-diamond
+openai/gpt-oss-20b,Epoch AI,OTIS Mock AIME 2024-2025,50.8%,2026-12-19,https://epoch.ai/benchmarks/otis-mock-aime-2024-2025
+google/gemma-4-26B-A4B-it,LMArena,Text arena score,1438,2026-12-18,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/text_style_control/latest
+google/gemma-4-26B-A4B-it,LMArena,Text arena rank,110,2026-12-18,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/text_style_control/latest
+google/gemma-4-26B-A4B-it,Epoch AI,Epoch Capabilities Index,141.83,2026-12-19,https://epoch.ai/eci
+google/gemma-4-26B-A4B-it,Epoch AI,GPQA Diamond,73.2%,2026-12-19,https://epoch.ai/benchmarks/gpqa-diamond
+google/gemma-4-26B-A4B-it,Epoch AI,OTIS Mock AIME 2024-2025,82.2%,2026-12-19,https://epoch.ai/benchmarks/otis-mock-aime-2024-2025
+google/gemma-4-31B-it,LMArena,Text arena score,1453,2026-12-18,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/text_style_control/latest
+google/gemma-4-31B-it,LMArena,Text arena rank,87,2026-12-18,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/text_style_control/latest
+google/gemma-4-31B-it,Epoch AI,Epoch Capabilities Index,146.48,2026-12-19,https://epoch.ai/eci
+google/gemma-4-31B-it,Epoch AI,GPQA Diamond,86.6%,2026-12-19,https://epoch.ai/benchmarks/gpqa-diamond
+google/gemma-4-31B-it,Epoch AI,OTIS Mock AIME 2024-2025,84.4%,2026-12-19,https://epoch.ai/benchmarks/otis-mock-aime-2024-2025
+google/gemma-4-31B-it,Epoch AI,FrontierMath Tiers 1-3,40.0%,2026-12-19,https://epoch.ai/benchmarks/frontiermath-tiers-1-3-v2
+google/gemma-4-31B-it,Epoch AI,FrontierMath Tier 4,4.9%,2026-12-19,https://epoch.ai/benchmarks/frontiermath-tier-4-v2
+google/gemma-4-31B-it,Epoch AI,SimpleQA Verified,10.9%,2026-12-19,https://epoch.ai/benchmarks/simple-qa-verified
+microsoft/phi-4,LMArena,Text arena score,1256,2026-12-18,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/text_style_control/latest
+microsoft/phi-4,LMArena,Text arena rank,335,2026-12-18,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/text_style_control/latest
+microsoft/phi-4,Epoch AI,Epoch Capabilities Index,129.4,2026-12-19,https://epoch.ai/eci
+microsoft/phi-4,Epoch AI,GPQA Diamond,56.1%,2026-12-19,https://epoch.ai/benchmarks/gpqa-diamond
+microsoft/phi-4,Epoch AI,OTIS Mock AIME 2024-2025,13.8%,2026-12-19,https://epoch.ai/benchmarks/otis-mock-aime-2024-2025
+microsoft/phi-4,Epoch AI,MATH Level 5,64.9%,2026-12-19,https://epoch.ai/benchmarks/math-level-5
+nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16,LMArena,Text arena score,1351,2026-12-18,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/text_style_control/latest
+nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16,LMArena,Text arena rank,232,2026-12-18,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/text_style_control/latest
+nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16,LMArena,Text arena score,1415,2026-12-18,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/text_style_control/latest
+nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16,LMArena,Text arena rank,152,2026-12-18,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/text_style_control/latest
+nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16,LMArena,Text arena score,1427,2026-12-18,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/text_style_control/latest
+nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16,LMArena,Text arena rank,128,2026-12-18,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/text_style_control/latest
+nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16,Epoch AI,Epoch Capabilities Index,147.31,2026-12-19,https://epoch.ai/eci
+nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16,Epoch AI,GPQA Diamond,85.4%,2026-12-19,https://epoch.ai/benchmarks/gpqa-diamond
+nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16,Epoch AI,OTIS Mock AIME 2024-2025,86.7%,2026-12-19,https://epoch.ai/benchmarks/otis-mock-aime-2024-2025
+allenai/Olmo-3.1-32B-Instruct,LMArena,Text arena score,1329,2026-12-18,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/text_style_control/latest
+allenai/Olmo-3.1-32B-Instruct,LMArena,Text arena rank,261,2026-12-18,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/text_style_control/latest
+ibm-granite/granite-4.2-3b,LMArena,Text arena score,1290,2026-12-18,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/text_style_control/latest
+ibm-granite/granite-4.2-3b,LMArena,Text arena rank,307,2026-12-18,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/text_style_control/latest
+ibm-granite/granite-4.2-8b,LMArena,Text arena score,1290,2026-12-18,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/text_style_control/latest
+ibm-granite/granite-4.2-8b,LMArena,Text arena rank,306,2026-12-18,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/text_style_control/latest
+ibm-granite/granite-4.2-30b,LMArena,Text arena score,1339,2026-12-18,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/text_style_control/latest
+ibm-granite/granite-4.2-30b,LMArena,Text arena rank,250,2026-12-18,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/text_style_control/latest
+Amazon-FMR/Ergo-bf16,Epoch AI,Epoch Capabilities Index,157.17,2026-12-19,https://epoch.ai/eci
+Amazon-FMR/Ergo-bf16,Epoch AI,GPQA Diamond,91.5%,2026-12-19,https://epoch.ai/benchmarks/gpqa-diamond
+Amazon-FMR/Ergo-bf16,Epoch AI,OTIS Mock AIME 2024-2025,97.2%,2026-12-19,https://epoch.ai/benchmarks/otis-mock-aime-2024-2025
+Amazon-FMR/Ergo-bf16,Epoch AI,FrontierMath Tiers 1-3,69.8%,2026-12-19,https://epoch.ai/benchmarks/frontiermath-tiers-1-3-v2
+Amazon-FMR/Ergo-bf16,Epoch AI,FrontierMath Tier 4,51.2%,2026-12-19,https://epoch.ai/benchmarks/frontiermath-tier-4-v2
+Amazon-FMR/Ergo-bf16,Epoch AI,SimpleQA Verified,39.3%,2026-12-19,https://epoch.ai/benchmarks/simple-qa-verified
+thinkingmachines/Inkling,LMArena,Text arena score,1442,2026-12-18,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/text_style_control/latest
+thinkingmachines/Inkling,LMArena,Text arena rank,102,2026-12-18,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/text_style_control/latest
+thinkingmachines/Inkling,Epoch AI,Epoch Capabilities Index,148.41,2026-12-19,https://epoch.ai/eci
+thinkingmachines/Inkling,Epoch AI,GPQA Diamond,88.3%,2026-12-19,https://epoch.ai/benchmarks/gpqa-diamond
+thinkingmachines/Inkling,Epoch AI,OTIS Mock AIME 2024-2025,88.9%,2026-12-19,https://epoch.ai/benchmarks/otis-mock-aime-2024-2025
+thinkingmachines/Inkling,Epoch AI,FrontierMath Tiers 1-3,33.3%,2026-12-19,https://epoch.ai/benchmarks/frontiermath-tiers-1-3-v2
+thinkingmachines/Inkling,Epoch AI,FrontierMath Tier 4,4.9%,2026-12-19,https://epoch.ai/benchmarks/frontiermath-tier-4-v2
+thinkingmachines/Inkling,Epoch AI,SimpleQA Verified,40.3%,2026-12-19,https://epoch.ai/benchmarks/simple-qa-verified
+thinkingmachines/Inkling-2-Small,LMArena,Text arena score,1411,2026-12-18,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/text_style_control/latest
+thinkingmachines/Inkling-2-Small,LMArena,Text arena rank,164,2026-12-18,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/text_style_control/latest
+thinkingmachines/Inkling-2-Small,Epoch AI,Epoch Capabilities Index,159.02,2026-12-19,https://epoch.ai/eci
+thinkingmachines/Inkling-2-Mini,LMArena,Text arena score,1369,2026-12-18,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/text_style_control/latest
+thinkingmachines/Inkling-2-Mini,LMArena,Text arena rank,213,2026-12-18,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/text_style_control/latest
+thinkingmachines/Inkling-2-Mini,Epoch AI,Epoch Capabilities Index,151.51,2026-12-19,https://epoch.ai/eci
+thinkingmachines/Inkling-2-Mini,Epoch AI,GPQA Diamond,86.9%,2026-12-19,https://epoch.ai/benchmarks/gpqa-diamond
+thinkingmachines/Inkling-2-Mini,Epoch AI,OTIS Mock AIME 2024-2025,92.5%,2026-12-19,https://epoch.ai/benchmarks/otis-mock-aime-2024-2025
+thinkingmachines/Inkling-2-Mini,Epoch AI,FrontierMath Tiers 1-3,41.1%,2026-12-19,https://epoch.ai/benchmarks/frontiermath-tiers-1-3-v2
+thinkingmachines/Inkling-2-Mini,Epoch AI,FrontierMath Tier 4,9.8%,2026-12-19,https://epoch.ai/benchmarks/frontiermath-tier-4-v2
+thinkingmachines/Inkling-2-Mini,Epoch AI,SimpleQA Verified,8.6%,2026-12-19,https://epoch.ai/benchmarks/simple-qa-verified
+reflection/Beam-1.0-501B-A23B,LMArena,Text arena score,1433,2026-12-18,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/text_style_control/latest
+reflection/Beam-1.0-501B-A23B,LMArena,Text arena rank,121,2026-12-18,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/text_style_control/latest
+reflection/Beam-1.0-501B-A23B,Epoch AI,Epoch Capabilities Index,151.0,2026-12-19,https://epoch.ai/eci
+arcee-ai/Trinity-Large-Thinking,LMArena,Text arena score,1367,2026-12-18,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/text_style_control/latest
+arcee-ai/Trinity-Large-Thinking,LMArena,Text arena rank,214,2026-12-18,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/text_style_control/latest
+mistralai/Mistral-Large-4-1T-A52B,LMArena,Text arena score,1423,2026-12-18,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/text_style_control/latest
+mistralai/Mistral-Large-4-1T-A52B,LMArena,Text arena rank,139,2026-12-18,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/text_style_control/latest
+mistralai/Mistral-Large-4-1T-A52B,Epoch AI,Epoch Capabilities Index,154.98,2026-12-19,https://epoch.ai/eci
+mistralai/Mistral-Large-4-1T-A52B,Epoch AI,GPQA Diamond,90.2%,2026-12-19,https://epoch.ai/benchmarks/gpqa-diamond
+mistralai/Mistral-Large-4-1T-A52B,Epoch AI,OTIS Mock AIME 2024-2025,99.4%,2026-12-19,https://epoch.ai/benchmarks/otis-mock-aime-2024-2025
+mistralai/Mistral-Large-4-1T-A52B,Epoch AI,SimpleQA Verified,22.4%,2026-12-19,https://epoch.ai/benchmarks/simple-qa-verified
+mistralai/NemoChonk-Flash-422B-A24B-Preview,Epoch AI,Epoch Capabilities Index,160.37,2026-12-19,https://epoch.ai/eci
+mistralai/NemoChonk-Flash-422B-A24B-Preview,Epoch AI,GPQA Diamond,93.6%,2026-12-19,https://epoch.ai/benchmarks/gpqa-diamond
+mistralai/NemoChonk-Flash-422B-A24B-Preview,Epoch AI,OTIS Mock AIME 2024-2025,100.0%,2026-12-19,https://epoch.ai/benchmarks/otis-mock-aime-2024-2025
+mistralai/NemoChonk-Flash-422B-A24B-Preview,Epoch AI,FrontierMath Tiers 1-3,82.1%,2026-12-19,https://epoch.ai/benchmarks/frontiermath-tiers-1-3-v2
+mistralai/NemoChonk-Flash-422B-A24B-Preview,Epoch AI,FrontierMath Tier 4,56.1%,2026-12-19,https://epoch.ai/benchmarks/frontiermath-tier-4-v2
+mistralai/NemoChonk-Flash-422B-A24B-Preview,Epoch AI,SimpleQA Verified,29.6%,2026-12-19,https://epoch.ai/benchmarks/simple-qa-verified
+mistralai/Mistral-Medium-3.5-128B,LMArena,Text arena score,1426,2026-12-18,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/text_style_control/latest
+mistralai/Mistral-Medium-3.5-128B,LMArena,Text arena rank,131,2026-12-18,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/text_style_control/latest
+mistralai/Mistral-Medium-3.5-128B,Epoch AI,Epoch Capabilities Index,140.23,2026-12-19,https://epoch.ai/eci

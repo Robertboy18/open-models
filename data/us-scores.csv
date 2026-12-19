@@ -1,0 +1,197 @@
+hf_id,task,benchmark,score,setting,source_url
+meta-models/Muse-Spark-Open-816B-A42B,knowledge,HLE-Diamond (no tools),26.1,"xhigh, no tools",https://huggingface.co/meta-models/Muse-Spark-Open-816B-A42B
+meta-models/Muse-Spark-Open-816B-A42B,knowledge,HLE (w/ tools),61.0,"xhigh, with tools",https://huggingface.co/meta-models/Muse-Spark-Open-816B-A42B
+meta-models/Muse-Spark-Open-816B-A42B,knowledge,GPQA Diamond,89.0,xhigh,https://huggingface.co/meta-models/Muse-Spark-Open-816B-A42B
+meta-models/Muse-Spark-Open-816B-A42B,agents,Terminal-Bench 2.1,76.4,"xhigh, Terminus 2 agent",https://huggingface.co/meta-models/Muse-Spark-Open-816B-A42B
+meta-models/Muse-Glimmer-1.5-30B,agents,Terminal-Bench 4.1 (AA),34.9,xhigh,https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B
+meta-models/Muse-Glimmer-1.5-30B,knowledge,HLE Diamond (AA),24.7,xhigh,https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B
+facebook/MobileLLM-R2-2.5B,math,AIME25,49.0,avg@16,https://huggingface.co/facebook/MobileLLM-R2-2.5B
+facebook/MobileLLM-R2-2.5B,knowledge,GPQA-Diamond,45.2,,https://huggingface.co/facebook/MobileLLM-R2-2.5B
+facebook/MobileLLM-R2-2.5B,coding,LiveCodeBench v6,47.3,v6,https://huggingface.co/facebook/MobileLLM-R2-2.5B
+facebook/MobileLLM-R2-2.5B,coding,SWE-Bench Verified,30.9,,https://huggingface.co/facebook/MobileLLM-R2-2.5B
+facebook/MobileLLM-R2-2.5B,agents,Terminal-Bench 2.0,5.2,,https://huggingface.co/facebook/MobileLLM-R2-2.5B
+facebook/MobileLLM-R2-2.5B,coding,Aider Polyglot,6.5,,https://huggingface.co/facebook/MobileLLM-R2-2.5B
+openai/gpt-oss-120b,math,AIME 2025 (no tools),92.5,"high reasoning, no tools",https://arxiv.org/html/2508.10925
+openai/gpt-oss-120b,math,AIME 2025 (with tools),97.9,"high reasoning, with tools",https://arxiv.org/html/2508.10925
+openai/gpt-oss-120b,knowledge,GPQA Diamond (no tools),80.1,"high reasoning, no tools",https://arxiv.org/html/2508.10925
+openai/gpt-oss-120b,knowledge,GPQA Diamond (with tools),80.9,"high reasoning, with tools",https://arxiv.org/html/2508.10925
+openai/gpt-oss-120b,knowledge,HLE (no tools),14.9,"high reasoning, no tools",https://arxiv.org/html/2508.10925
+openai/gpt-oss-120b,knowledge,HLE (with tools),19.0,"high reasoning, with tools",https://arxiv.org/html/2508.10925
+openai/gpt-oss-120b,coding,SWE-Bench Verified,62.4,high reasoning,https://arxiv.org/html/2508.10925
+openai/gpt-oss-120b,coding,Aider Polyglot,44.4,high reasoning,https://arxiv.org/html/2508.10925
+openai/gpt-oss-120b,agents,Tau-Bench Retail,67.8,high reasoning; tau-bench v1,https://arxiv.org/html/2508.10925
+openai/gpt-oss-120b,agents,Tau-Bench Airline,49.2,high reasoning; tau-bench v1,https://arxiv.org/html/2508.10925
+openai/gpt-oss-20b,math,AIME 2025 (no tools),91.7,"high reasoning, no tools",https://arxiv.org/html/2508.10925
+openai/gpt-oss-20b,math,AIME 2025 (with tools),98.7,"high reasoning, with tools",https://arxiv.org/html/2508.10925
+openai/gpt-oss-20b,knowledge,GPQA Diamond (no tools),71.5,"high reasoning, no tools",https://arxiv.org/html/2508.10925
+openai/gpt-oss-20b,knowledge,GPQA Diamond (with tools),74.2,"high reasoning, with tools",https://arxiv.org/html/2508.10925
+openai/gpt-oss-20b,knowledge,HLE (no tools),10.9,"high reasoning, no tools",https://arxiv.org/html/2508.10925
+openai/gpt-oss-20b,knowledge,HLE (with tools),17.3,"high reasoning, with tools",https://arxiv.org/html/2508.10925
+openai/gpt-oss-20b,coding,SWE-Bench Verified,60.7,high reasoning,https://arxiv.org/html/2508.10925
+openai/gpt-oss-20b,coding,Aider Polyglot,34.2,high reasoning,https://arxiv.org/html/2508.10925
+openai/gpt-oss-20b,agents,Tau-Bench Retail,54.8,high reasoning; tau-bench v1,https://arxiv.org/html/2508.10925
+openai/gpt-oss-20b,agents,Tau-Bench Airline,38.0,high reasoning; tau-bench v1,https://arxiv.org/html/2508.10925
+google/gemma-4-31B-it,knowledge,MMLU Pro,85.2,,https://huggingface.co/google/gemma-4-31B-it
+google/gemma-4-26B-A4B-it,knowledge,MMLU Pro,82.6,,https://huggingface.co/google/gemma-4-26B-A4B-it
+google/gemma-4-12B-it,knowledge,MMLU Pro,77.2,,https://huggingface.co/google/gemma-4-12B-it
+google/gemma-4-E4B-it,knowledge,MMLU Pro,69.4,,https://huggingface.co/google/gemma-4-E4B-it
+google/gemma-4-E2B-it,knowledge,MMLU Pro,60.0,,https://huggingface.co/google/gemma-4-E2B-it
+google/gemma-4-31B-it,math,AIME 2026 no tools,89.2,no tools,https://huggingface.co/google/gemma-4-31B-it
+google/gemma-4-26B-A4B-it,math,AIME 2026 no tools,88.3,no tools,https://huggingface.co/google/gemma-4-26B-A4B-it
+google/gemma-4-12B-it,math,AIME 2026 no tools,77.5,no tools,https://huggingface.co/google/gemma-4-12B-it
+google/gemma-4-E4B-it,math,AIME 2026 no tools,42.5,no tools,https://huggingface.co/google/gemma-4-E4B-it
+google/gemma-4-E2B-it,math,AIME 2026 no tools,37.5,no tools,https://huggingface.co/google/gemma-4-E2B-it
+google/gemma-4-31B-it,coding,LiveCodeBench v6,80.0,v6,https://huggingface.co/google/gemma-4-31B-it
+google/gemma-4-26B-A4B-it,coding,LiveCodeBench v6,77.1,v6,https://huggingface.co/google/gemma-4-26B-A4B-it
+google/gemma-4-12B-it,coding,LiveCodeBench v6,72.0,v6,https://huggingface.co/google/gemma-4-12B-it
+google/gemma-4-E4B-it,coding,LiveCodeBench v6,52.0,v6,https://huggingface.co/google/gemma-4-E4B-it
+google/gemma-4-E2B-it,coding,LiveCodeBench v6,44.0,v6,https://huggingface.co/google/gemma-4-E2B-it
+google/gemma-4-31B-it,knowledge,GPQA Diamond,84.3,,https://huggingface.co/google/gemma-4-31B-it
+google/gemma-4-26B-A4B-it,knowledge,GPQA Diamond,82.3,,https://huggingface.co/google/gemma-4-26B-A4B-it
+google/gemma-4-12B-it,knowledge,GPQA Diamond,78.8,,https://huggingface.co/google/gemma-4-12B-it
+google/gemma-4-E4B-it,knowledge,GPQA Diamond,58.6,,https://huggingface.co/google/gemma-4-E4B-it
+google/gemma-4-E2B-it,knowledge,GPQA Diamond,43.4,,https://huggingface.co/google/gemma-4-E2B-it
+google/gemma-4-31B-it,agents,Tau2 (average over 3),76.9,average over 3,https://huggingface.co/google/gemma-4-31B-it
+google/gemma-4-26B-A4B-it,agents,Tau2 (average over 3),68.2,average over 3,https://huggingface.co/google/gemma-4-26B-A4B-it
+google/gemma-4-12B-it,agents,Tau2 (average over 3),69.0,average over 3,https://huggingface.co/google/gemma-4-12B-it
+google/gemma-4-E4B-it,agents,Tau2 (average over 3),42.2,average over 3,https://huggingface.co/google/gemma-4-E4B-it
+google/gemma-4-E2B-it,agents,Tau2 (average over 3),24.5,average over 3,https://huggingface.co/google/gemma-4-E2B-it
+google/gemma-4-31B-it,knowledge,HLE no tools,19.5,no tools,https://huggingface.co/google/gemma-4-31B-it
+google/gemma-4-26B-A4B-it,knowledge,HLE no tools,8.7,no tools,https://huggingface.co/google/gemma-4-26B-A4B-it
+google/gemma-4-12B-it,knowledge,HLE no tools,5.2,no tools,https://huggingface.co/google/gemma-4-12B-it
+google/gemma-4-31B-it,knowledge,HLE with search,26.5,with search,https://huggingface.co/google/gemma-4-31B-it
+google/gemma-4-26B-A4B-it,knowledge,HLE with search,17.2,with search,https://huggingface.co/google/gemma-4-26B-A4B-it
+microsoft/phi-4,knowledge,GPQA,56.1,,https://huggingface.co/microsoft/phi-4
+microsoft/Phi-4-mini-instruct,knowledge,MMLU-Pro,52.8,"0-shot, CoT",https://huggingface.co/microsoft/Phi-4-mini-instruct
+microsoft/Phi-4-mini-instruct,knowledge,GPQA,25.2,"0-shot, CoT",https://huggingface.co/microsoft/Phi-4-mini-instruct
+microsoft/Aion-1.0-Instruct-2.3B,knowledge,MMLU-Pro,33.35,,https://huggingface.co/microsoft/Aion-1.0-Instruct-2.3B
+microsoft/Aion-1.0-Instruct-2.3B,knowledge,GPQA,28.18,,https://huggingface.co/microsoft/Aion-1.0-Instruct-2.3B
+microsoft/Aion-1.0-Instruct-2.3B,math,MATH-500,48.00,,https://huggingface.co/microsoft/Aion-1.0-Instruct-2.3B
+nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-BF16,agents,Tau2-Bench,31.27,BF16,https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-BF16
+nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-BF16,agents,Tau2-Bench,55.10,BF16,https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-BF16
+nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16,knowledge,MMLU Pro,81.94,,https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16
+nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16,knowledge,GPQA Diamond (no tools),75.44,no tools,https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16
+nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16,knowledge,"HLE (text-only, no tools)",11.72,"text-only, no tools",https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16
+nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16,coding,SWE-bench Verified,51.56,,https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16
+nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16,agents,Terminal-Bench 2.1,24.58,,https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16
+nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16,agents,BrowseComp,36.97,,https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16
+nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-BF16,agents,Terminal-Bench 2.1,53.93,BF16,https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-BF16
+nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-BF16,knowledge,HLE (no tools),28.73,"BF16, no tools",https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-BF16
+nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-BF16,knowledge,GPQA Diamond,88.83,BF16,https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-BF16
+nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-BF16,agents,BrowseComp,70.00,BF16,https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-BF16
+nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16,knowledge,GPQA-Diamond,89.52,,https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16
+nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16,knowledge,"HLE, text-only",31.79,text-only,https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16
+nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16,knowledge,"HLE, full set",29.20,full set,https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16
+nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16,coding,LiveCodeBench v6,88.22,v6,https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16
+nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16,agents,tau2-bench retail,69.24,,https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16
+nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16,agents,tau2-bench airline,76.50,,https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16
+nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16,agents,tau2-bench telecom,73.19,,https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16
+nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16,agents,BrowseComp,78,,https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16
+nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16,coding,SWE-bench Verified,71.10,,https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16
+nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16,agents,Terminal-Bench 2.1,60.67,,https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16
+nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16,agents,Terminal Bench 2.1,56.4,,https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16
+nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16,coding,SWE-Bench Verified,70.7,,https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16
+nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16,agents,BrowseComp,44.4,,https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16
+nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16,coding,LiveCodeBench (v6),89.0,v6,https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16
+nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16,knowledge,GPQA (no tools),87.0,no tools,https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16
+nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16,knowledge,HLE (no tools),26.7,no tools,https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16
+nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16,knowledge,HLE (with tools),37.4,with tools,https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16
+nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16,knowledge,MMLU-Pro,86.8,,https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16
+allenai/Olmo-3.1-32B-Instruct,math,AIME 2025,57.9,,https://huggingface.co/allenai/Olmo-3.1-32B-Instruct
+allenai/Olmo-3.1-32B-Instruct,coding,LiveCodeBench v3,54.7,v3,https://huggingface.co/allenai/Olmo-3.1-32B-Instruct
+allenai/Olmo-3.1-32B-Instruct,knowledge,GPQA,48.6,,https://huggingface.co/allenai/Olmo-3.1-32B-Instruct
+allenai/Olmo-3-7B-Instruct,math,AIME 2025,32.5,,https://huggingface.co/allenai/Olmo-3-7B-Instruct
+allenai/Olmo-3-7B-Instruct,coding,LiveCodeBench v3,29.5,v3,https://huggingface.co/allenai/Olmo-3-7B-Instruct
+allenai/Olmo-3-7B-Instruct,knowledge,GPQA,40.4,,https://huggingface.co/allenai/Olmo-3-7B-Instruct
+allenai/DR-Tulu2-4B,agents,BrowseComp,44.6,live web search (Serper + Jina),https://huggingface.co/allenai/DR-Tulu2-4B
+allenai/DR-Tulu2-4B,knowledge,HLE,31.7,"2,158 text-only questions, live web search",https://huggingface.co/allenai/DR-Tulu2-4B
+ibm-granite/granite-4.2-3b,math,AIME25,78.33,,https://huggingface.co/ibm-granite/granite-4.2-3b
+ibm-granite/granite-4.2-3b,math,HMMT Feb25,66.67,,https://huggingface.co/ibm-granite/granite-4.2-3b
+ibm-granite/granite-4.2-3b,knowledge,GPQA,54.80,,https://huggingface.co/ibm-granite/granite-4.2-3b
+ibm-granite/granite-4.2-3b,coding,LiveCodeBench v6,69.71,v6,https://huggingface.co/ibm-granite/granite-4.2-3b
+ibm-granite/granite-4.2-3b,knowledge,MMLU-Pro,67.84,,https://huggingface.co/ibm-granite/granite-4.2-3b
+ibm-granite/granite-4.2-8b,coding,SWE Bench Verified,47.67,,https://huggingface.co/ibm-granite/granite-4.2-8b
+ibm-granite/granite-4.2-8b,agents,Terminal-Bench 2.1,20.56,,https://huggingface.co/ibm-granite/granite-4.2-8b
+ibm-granite/granite-4.2-8b,math,AIME25,86.67,,https://huggingface.co/ibm-granite/granite-4.2-8b
+ibm-granite/granite-4.2-8b,math,HMMT Feb25,78.33,,https://huggingface.co/ibm-granite/granite-4.2-8b
+ibm-granite/granite-4.2-8b,knowledge,GPQA,64.14,,https://huggingface.co/ibm-granite/granite-4.2-8b
+ibm-granite/granite-4.2-8b,coding,LiveCodeBench v6,73.24,v6,https://huggingface.co/ibm-granite/granite-4.2-8b
+ibm-granite/granite-4.2-8b,knowledge,MMLU-Pro,74.04,,https://huggingface.co/ibm-granite/granite-4.2-8b
+ibm-granite/granite-4.2-30b,coding,SWE Bench Verified,57,,https://huggingface.co/ibm-granite/granite-4.2-30b
+ibm-granite/granite-4.2-30b,agents,Terminal-Bench 2.1,29.24,,https://huggingface.co/ibm-granite/granite-4.2-30b
+ibm-granite/granite-4.2-30b,math,AIME25,89.17,,https://huggingface.co/ibm-granite/granite-4.2-30b
+ibm-granite/granite-4.2-30b,math,HMMT Feb25,89.17,,https://huggingface.co/ibm-granite/granite-4.2-30b
+ibm-granite/granite-4.2-30b,knowledge,GPQA,66.41,,https://huggingface.co/ibm-granite/granite-4.2-30b
+ibm-granite/granite-4.2-30b,coding,LiveCodeBench v6,75.77,v6,https://huggingface.co/ibm-granite/granite-4.2-30b
+ibm-granite/granite-4.2-30b,knowledge,MMLU-Pro,77.60,,https://huggingface.co/ibm-granite/granite-4.2-30b
+Amazon-FMR/Ergo-bf16,agents,Terminal-Bench 4.0,46.2,pass@1,https://huggingface.co/Amazon-FMR/Ergo-bf16
+thinkingmachines/Inkling,knowledge,HLE (text only),29.7,text only,https://huggingface.co/thinkingmachines/Inkling
+thinkingmachines/Inkling,knowledge,HLE (with tools),46.0,with tools,https://huggingface.co/thinkingmachines/Inkling
+thinkingmachines/Inkling,math,AIME 2026,97.1,,https://huggingface.co/thinkingmachines/Inkling
+thinkingmachines/Inkling,knowledge,GPQA Diamond,87.2,,https://huggingface.co/thinkingmachines/Inkling
+thinkingmachines/Inkling,coding,SWEBench Verified,77.6,,https://huggingface.co/thinkingmachines/Inkling
+thinkingmachines/Inkling,agents,Terminal Bench 2.1 (Best Harness),63.8,best harness,https://huggingface.co/thinkingmachines/Inkling
+thinkingmachines/Inkling,agents,BrowseComp (w/ Ctx),77.1,with context management,https://huggingface.co/thinkingmachines/Inkling
+thinkingmachines/Inkling-2-Small,agents,BrowseComp,90.2,with compaction,https://huggingface.co/thinkingmachines/Inkling-2-Small
+thinkingmachines/Inkling-2-Small,knowledge,HLE-Diamond,28.7,,https://huggingface.co/thinkingmachines/Inkling-2-Small
+thinkingmachines/Inkling-2-Small,knowledge,HLE (text only),44.1,text only,https://huggingface.co/thinkingmachines/Inkling-2-Small
+thinkingmachines/Inkling-2-Mini,agents,Terminal Bench v4.0,5.6,mini-swe-agent v2.4.6,https://huggingface.co/thinkingmachines/Inkling-2-Mini
+thinkingmachines/Inkling-2-Mini,agents,Terminal Bench v2.1,71.6,pi v0.83.0,https://huggingface.co/thinkingmachines/Inkling-2-Mini
+thinkingmachines/Inkling-2-Mini,coding,SWEBench Verified,79.2,bash only,https://huggingface.co/thinkingmachines/Inkling-2-Mini
+thinkingmachines/Inkling-2-Mini,agents,BrowseComp,79.0,with compaction,https://huggingface.co/thinkingmachines/Inkling-2-Mini
+thinkingmachines/Inkling-2-Mini,knowledge,HLE-Diamond,15.2,,https://huggingface.co/thinkingmachines/Inkling-2-Mini
+reflection/Beam-1.0-501B-A23B,agents,Terminal Bench v2.1,80.1,BF16,https://huggingface.co/reflection/Beam-1.0-501B-A23B
+reflection/Beam-1.0-501B-A23B,coding,SWEBench Verified,81.6,BF16,https://huggingface.co/reflection/Beam-1.0-501B-A23B
+reflection/Beam-1.0-501B-A23B,math,AIME 2026,97.7,BF16,https://huggingface.co/reflection/Beam-1.0-501B-A23B
+reflection/Beam-1.0-501B-A23B,knowledge,HLE (no tools),36.0,"BF16, no tools",https://huggingface.co/reflection/Beam-1.0-501B-A23B
+reflection/Beam-1.0-501B-A23B,knowledge,HLE (with tools),51.1,"BF16, with tools",https://huggingface.co/reflection/Beam-1.0-501B-A23B
+reflection/Beam-1.0-501B-A23B,knowledge,GPQA Diamond,90.6,BF16,https://huggingface.co/reflection/Beam-1.0-501B-A23B
+reflection/Beam-1.0-501B-A23B,coding,LiveCodeBench,88.3,BF16; version not stated,https://huggingface.co/reflection/Beam-1.0-501B-A23B
+reflection/Beam-1.0-501B-A23B,agents,BrowseComp w/ context management,76.8,"BF16, with context management",https://huggingface.co/reflection/Beam-1.0-501B-A23B
+PrimeIntellect/INTELLECT-4,agents,Terminal-Bench 2.1,81.0,native RLM harness,https://huggingface.co/PrimeIntellect/INTELLECT-4
+PrimeIntellect/INTELLECT-4,knowledge,HLE-Diamond (text only),68.3,native RLM harness,https://huggingface.co/PrimeIntellect/INTELLECT-4
+HuggingFaceTB/SmolLM3-3B,math,AIME 2025,9.3,no extended thinking,https://huggingface.co/HuggingFaceTB/SmolLM3-3B
+HuggingFaceTB/SmolLM3-3B,coding,LiveCodeBench v4,15.2,"v4, no extended thinking",https://huggingface.co/HuggingFaceTB/SmolLM3-3B
+HuggingFaceTB/SmolLM3-3B,knowledge,GPQA Diamond,35.7,no extended thinking,https://huggingface.co/HuggingFaceTB/SmolLM3-3B
+HuggingFaceTB/SmolLM3-3B,math,AIME 2025,36.7,extended thinking,https://huggingface.co/HuggingFaceTB/SmolLM3-3B
+HuggingFaceTB/SmolLM3-3B,coding,LiveCodeBench v4,30.0,"v4, extended thinking",https://huggingface.co/HuggingFaceTB/SmolLM3-3B
+HuggingFaceTB/SmolLM3-3B,knowledge,GPQA Diamond,41.7,extended thinking,https://huggingface.co/HuggingFaceTB/SmolLM3-3B
+marin-community/marin-32b-base,knowledge,GPQA,34.0,"base model, LM Eval Harness",https://huggingface.co/marin-community/marin-32b-base
+marin-community/marin-32b-base,knowledge,MMLU Pro,45.1,"base model, LM Eval Harness",https://huggingface.co/marin-community/marin-32b-base
+arcee-ai/Trinity-Large-Thinking,knowledge,GPQA-Diamond,76.3,,https://huggingface.co/arcee-ai/Trinity-Large-Thinking
+arcee-ai/Trinity-Large-Thinking,agents,Tau2-Airline,88.0,,https://huggingface.co/arcee-ai/Trinity-Large-Thinking
+arcee-ai/Trinity-Large-Thinking,agents,Tau2-Telecom,94.7,,https://huggingface.co/arcee-ai/Trinity-Large-Thinking
+arcee-ai/Trinity-Large-Thinking,math,AIME25,96.3,,https://huggingface.co/arcee-ai/Trinity-Large-Thinking
+arcee-ai/Trinity-Large-Thinking,knowledge,MMLU-Pro,83.4,,https://huggingface.co/arcee-ai/Trinity-Large-Thinking
+arcee-ai/Trinity-Large-Thinking,coding,SWE-bench Verified*,63.2,asterisked on card,https://huggingface.co/arcee-ai/Trinity-Large-Thinking
+NousResearch/Arete-27B,agents,Terminal-Bench-2.1,70,Nous's own run,https://huggingface.co/NousResearch/Arete-27B
+NousResearch/Hermes-4.3-36B,math,AIME 25,69.3,,https://huggingface.co/NousResearch/Hermes-4.3-36B
+NousResearch/Hermes-4.3-36B,knowledge,GPQA Diamond,65.5,,https://huggingface.co/NousResearch/Hermes-4.3-36B
+NousResearch/Hermes-4.3-36B,math,MATH-500,93.8,,https://huggingface.co/NousResearch/Hermes-4.3-36B
+NousResearch/Hermes-4.3-36B,knowledge,MMLU-Pro,80.7,,https://huggingface.co/NousResearch/Hermes-4.3-36B
+ServiceNow-AI/Apriel-Agent-26B-A4B-Preview,agents,Terminal-Bench 2.1 Lite,36.7,task success rate,https://huggingface.co/ServiceNow-AI/Apriel-Agent-26B-A4B-Preview
+ServiceNow-AI/Apriel-Agent-26B-A4B-Preview,coding,LiveCodeBench (July–December 2024),82.01,"pass@1, July–December 2024 window",https://huggingface.co/ServiceNow-AI/Apriel-Agent-26B-A4B-Preview
+ServiceNow-AI/Apriel-Agent-26B-A4B-Preview,math,AIME 2026,85.33,,https://huggingface.co/ServiceNow-AI/Apriel-Agent-26B-A4B-Preview
+ServiceNow-AI/Apriel-Agent-26B-A4B-Preview,knowledge,MMLU-Pro,83.35,,https://huggingface.co/ServiceNow-AI/Apriel-Agent-26B-A4B-Preview
+LiquidAI/LFM3-1.7B,coding,SWE-bench Verified (OpenCode),43.40,"OpenCode agent, up to 250 turns",https://huggingface.co/LiquidAI/LFM3-1.7B
+LiquidAI/LFM3-1.7B,agents,Terminal-Bench 2.1 (OpenCode),12.92,"OpenCode agent, up to 100 turns",https://huggingface.co/LiquidAI/LFM3-1.7B
+LiquidAI/LFM3-1.7B,coding,LiveCodeBench v6,73.46,v6,https://huggingface.co/LiquidAI/LFM3-1.7B
+LiquidAI/LFM3-1.7B,knowledge,GPQA Diamond,63.37,,https://huggingface.co/LiquidAI/LFM3-1.7B
+LiquidAI/LFM3-1.7B,knowledge,Humanity's Last Exam (no tools),7.17,no tools,https://huggingface.co/LiquidAI/LFM3-1.7B
+LiquidAI/LFM3-1.7B,knowledge,Humanity's Last Exam (with tools),13.90,with tools,https://huggingface.co/LiquidAI/LFM3-1.7B
+LiquidAI/LFM2.5-24B-A2B,knowledge,GPQA Diamond,74.42,,https://huggingface.co/LiquidAI/LFM2.5-24B-A2B
+LiquidAI/LFM2.5-24B-A2B,knowledge,HLE,7.40,,https://huggingface.co/LiquidAI/LFM2.5-24B-A2B
+LiquidAI/LFM2.5-24B-A2B,math,MATH-500,96.04,,https://huggingface.co/LiquidAI/LFM2.5-24B-A2B
+LiquidAI/LFM2.5-24B-A2B,coding,SWE-Bench Verified (OpenCode),51.00,OpenCode,https://huggingface.co/LiquidAI/LFM2.5-24B-A2B
+EssentialAI/rnj-1.5-instruct,coding,SWE-Bench Verified,25,mini-swe-agent harness (card text),https://huggingface.co/EssentialAI/rnj-1.5-instruct
+Zyphra/ZAYA1-8B,math,AIME'26,89.1,,https://huggingface.co/Zyphra/ZAYA1-8B
+Zyphra/ZAYA1-8B,math,HMMT Feb.'26,71.6,,https://huggingface.co/Zyphra/ZAYA1-8B
+Zyphra/ZAYA1-8B,coding,LiveCodeBench-v6,65.8,v6,https://huggingface.co/Zyphra/ZAYA1-8B
+Zyphra/ZAYA1-8B,knowledge,GPQA-Diamond,71.0,,https://huggingface.co/Zyphra/ZAYA1-8B
+Zyphra/ZAYA1-8B,knowledge,MMLU-Pro,74.2,,https://huggingface.co/Zyphra/ZAYA1-8B
+Zyphra/ZAYA1-8B,agents,τ²,43.12,,https://huggingface.co/Zyphra/ZAYA1-8B
+Zyphra/ZAYA1.5-8B-Diffusion,coding,SWE-bench Verified,61.1,Hermes harness,https://huggingface.co/Zyphra/ZAYA1.5-8B-Diffusion
+Zyphra/ZAYA1.5-8B-Diffusion,agents,Terminal-Bench 2.1,27.7,Terminus-2,https://huggingface.co/Zyphra/ZAYA1.5-8B-Diffusion
+Zyphra/ZAYA1.5-8B-Diffusion,math,HMMT Feb 2026,77.5,,https://huggingface.co/Zyphra/ZAYA1.5-8B-Diffusion
+Zyphra/ZAYA1.5-8B-Diffusion,coding,LiveCodeBench v6,77.3,"v6, 100-prompt subset",https://huggingface.co/Zyphra/ZAYA1.5-8B-Diffusion
+Zyphra/ZAYA1.5-8B-Diffusion,knowledge,HLE-Diamond,6.6,reasoning subset,https://huggingface.co/Zyphra/ZAYA1.5-8B-Diffusion
