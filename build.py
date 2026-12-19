@@ -9,6 +9,7 @@ data/hf.json                        Hugging Face downloads and dates (written by
 geo/countries.json                  simplified Natural Earth outlines (public domain)
 """
 import csv, html, json, math, re, shutil
+import features
 from collections import Counter, defaultdict
 from datetime import date
 from pathlib import Path
@@ -326,7 +327,7 @@ def table(models, order):
         out.append('<tr class="row o-%s f-%s a-%s k-%s y-%s"><td><a href="%s">%s</a><small>%s · %s · %s</small></td><td>%s</td>'
                    '<td class="num">%s%s</td><td class="num">%s</td><td><span class="badge lv-%s">%s</span></td><td>%s</td>'
                    '<td class="num">%s</td></tr>'
-                   % (m['openness'], m['tier'], m['arch'], m['kind'], m['year'], e(link(m)), e(m['model']), e(m['lab']),
+                   % (m['openness'], m['tier'], m['arch'], m['kind'], m['year'], e(m['page']), e(m['model']), e(m['lab']),
                       e(m['country']), e(short(m['license'], 24)), ARCH_NAME[m['arch']], fmt_params(m['total']) if m['total'] else '–',
                       '<small> · %s active</small>' % fmt_params(m['active']) if m['active'] else '', mem, m['openness'], ev,
                       m['released'], fmt_n(m['downloads']) if m['downloads'] else '–'))
@@ -352,7 +353,7 @@ def shell(title, pre, body, active):
         body = body.replace(label, label + control)
     nav = ''.join('<a href="%s"%s>%s</a>' % (h, ' class="on"' if n == active else '', n)
                   for h, n in (('index.html', 'Overview'), ('models.html', 'Models'), ('benchmarks.html', 'Benchmarks'),
-                               ('access.html', 'Access'), ('index.html#contribute', 'Contribute')))
+                               ('run.html', 'Run it'), ('access.html', 'Access'), ('methodology.html', 'Methodology')))
     return ('<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
             '<title>%s</title><meta name="description" content="Open models: how open each one is, how big it is, what it takes to run, '
             'and how it scores."><link rel="stylesheet" href="style.css?v=4"></head><body>%s<header class="top"><div class="wrap bar">'
@@ -509,7 +510,7 @@ def access_page():
 
 
 def main():
-    models = load()
+    models = features.enrich(load())
     if not models:
         fail('no models in data/')
     if DIST.exists():
@@ -521,6 +522,13 @@ def main():
     (DIST / 'access.html').write_text(access_page(), encoding='utf-8')
     (DIST / 'models.html').write_text(models_page(models), encoding='utf-8')
     (DIST / 'benchmarks.html').write_text(bench_page(models), encoding='utf-8')
+    for m in models:
+        (DIST / m['page']).write_text(shell('%s · Open Models' % m['model'], '', features.model_page(m, LEVEL_NAME, ARCH_NAME, fmt_params),
+                                            'Models'), encoding='utf-8')
+    pre, body, style = features.run_page(models, fmt_params, LEVEL_NAME)
+    (DIST / 'run.html').write_text(shell('What can I run? · Open Models', pre, body + style, 'Run it'), encoding='utf-8')
+    (DIST / 'methodology.html').write_text(shell('Methodology · Open Models', '', features.methodology_page(
+        len(models), sum(1 for m in models if m['comp']), sum(1 for m in models if m['kv'])), 'Methodology'), encoding='utf-8')
     keep = MODEL_COLS + ['arch', 'kind', 'year', 'downloads', 'updated', 'scores', 'indep']
     (DIST / 'data.json').write_text(json.dumps([{k: m[k] for k in keep} for m in models], indent=1, ensure_ascii=False))
     print('%d models, %d lab scores, %d independent scores' % (len(models), sum(len(m['scores']) for m in models),
