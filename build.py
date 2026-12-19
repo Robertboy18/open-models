@@ -354,37 +354,22 @@ def shell(title, pre, body, active):
 
 
 def index_page(models):
-    rank_metrics = [('arena', 'Text arena score', 'LMArena'), ('eci', 'Epoch Capabilities Index', 'Epoch AI')]
-    pre = (radios('met', [k for k, _, _ in rank_metrics], 'arena') + radios('kind', ['all', 'company', 'research']))
     legend = '<div class="legend">%s<span><i class="ringkey"></i>open data and code</span></div>' % ''.join(
         '<span><i style="background:%s"></i>%s</span>' % (col, n) for _, n, col in ARCHS)
-    fig = 1
-    fig += 1
-    panels = ''.join('<div class="kp m-%s k-%s">%s</div>' % (mk, kk, ranking(models, metric, None if kk == 'all' else kk))
-                     for mk, metric, _ in rank_metrics for kk in ('all', 'company', 'research'))
-    rank = ('<section id="ranking"><div class="wrap"><div class="head"><h2>Best open models</h2><div class="rank-ctl">%s%s</div></div>%s'
-            '<p class="sub"><b>Figure 2.</b> Independent scores, top 20. LMArena ranks models by human preference votes (text, style control); '
-            'its bars start at a baseline, since only differences matter. Epoch AI\'s Capabilities Index combines many benchmarks. '
-            'Hover a bar for details, click it for the source. For more evaluations see <a href="https://artificialanalysis.ai/models/open-source">Artificial Analysis</a>.</p>'
-            '</div></section>') % (
-        seg('Source', 'met', [(k, src) for k, _, src in rank_metrics]),
-        seg('Made by', 'kind', [('all', 'All')] + KINDS), panels)
     body = '''<main>
 <section class="hero"><div class="wrap">
 <h1>Open Models</h1>
 <p class="lede">I’d love to see more of us building AI in the open. The ability to train, study and improve these models is increasingly concentrated in a handful of companies. I think we need more community efforts that bring universities, independent researchers and developers together to share that work.</p>
 <p class="lede">A lot of models get called open, but what you get varies quite a bit. Sometimes you can download the weights and run the model yourself. Other teams also share their training code, data and recipes. Even then, the license can limit what you can build or share.</p>
 <p class="lede">So I put these models in one place to make it easier to see what’s available, how they perform and what you’d need to run them. I hope you’ll discover a few projects you’d like to contribute to along the way. I’ll keep this updated, and PRs are very welcome :)</p>
-<p class="browse"><a href="models.html">Search all models →</a> <a href="models.html#popular">Popular models</a></p>
 <div class="figure">%s%s<p class="sub"><b>Figure 1.</b> Every model here by size and release date. Hover a dot for details, click it for the model card.</p></div>
 </div></section>
-%s
-<section id="map"><div class="wrap"><div class="head"><h2>Where they come from</h2></div>%s<p class="sub"><b>Figure %d.</b> Open models here by the lab's home country. Hover a country for its labs.</p></div></section>
+<section id="map"><div class="wrap"><div class="head"><h2>Where they come from</h2></div>%s<p class="sub"><b>Figure 2.</b> Open models here by the lab's home country. Hover a country for its labs.</p></div></section>
 <section id="contribute"><div class="wrap"><div class="head"><h2>Contribute</h2></div>
 <p>Missing a model, or a number is off? Edit the CSV files in <code>data/</code> and open a pull request. The page rebuilds on every merge. The levels follow the spirit of the <a href="https://isitopen.ai/">Model Openness Framework</a> and the <a href="https://osai-index.eu">European Open Source AI Index</a>. The data is also available as <a href="data.json">data.json</a>.</p>
 <p class="sub">Sources. Text arena scores: LMArena (Arena Intelligence, Inc.), <a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset">Arena Leaderboard Dataset</a>, CC BY 4.0, ratings rounded to integers. Epoch AI, &lsquo;Capabilities &amp; benchmarking&rsquo;. Published online at epoch.ai. Retrieved from &lsquo;<a href="https://epoch.ai/benchmarks">https://epoch.ai/benchmarks</a>&rsquo; [online resource], CC BY 4.0. Parameters, licenses and downloads: Hugging Face. Lab-reported scores: each lab's model card or report, linked on every bar. Map outlines: Natural Earth (public domain).</p></div></section>
-</main>''' % (legend, hero_figure(models), rank, world_map(models), fig + 1)
-    return shell('Open Models', pre, body, 'Overview')
+</main>''' % (legend, hero_figure(models), world_map(models))
+    return shell('Open Models', '', body, 'Overview')
 
 
 def models_page(models):
@@ -437,8 +422,19 @@ filterModels()
 
 
 def bench_page(models):
+    rank_metrics = [('arena', 'Text arena score', 'LMArena'), ('eci', 'Epoch Capabilities Index', 'Epoch AI')]
+    pre = (radios('met', [k for k, _, _ in rank_metrics], 'arena') + radios('kind', ['all', 'company', 'research']))
+    panels = ''.join('<div class="kp m-%s k-%s">%s</div>' % (mk, kk, ranking(models, metric, None if kk == 'all' else kk))
+                     for mk, metric, _ in rank_metrics for kk in ('all', 'company', 'research'))
+    rank = ('<section id="ranking"><div class="wrap"><div class="head"><h2>Best open models</h2><div class="rank-ctl">%s%s</div></div>%s'
+            '<p class="sub">Independent scores, top 20. LMArena ranks models by human preference votes (text, style control); '
+            'its bars start at a baseline, since only differences matter. Epoch AI\'s Capabilities Index combines many benchmarks. '
+            'Hover a bar for details, click it for the source. For more evaluations see <a href="https://artificialanalysis.ai/models/open-source">Artificial Analysis</a>.</p>'
+            '</div></section>') % (
+        seg('Source', 'met', [(k, src) for k, _, src in rank_metrics]),
+        seg('Made by', 'kind', [('all', 'All')] + KINDS), panels)
     c = Counter((s['task'], s['bench']) for m in models for s in m['scores'])
-    pre = radios('task', [t for t, _ in TASKS], 'math')
+    pre += radios('task', [t for t, _ in TASKS], 'math')
     tabs = '<div class="tabs">%s</div>' % ''.join('<label for="task-%s">%s</label>' % (t, n) for t, n in TASKS)
     panels = ''
     for t, n in TASKS:
@@ -446,8 +442,8 @@ def bench_page(models):
         charts = ''.join('<div class="bench"><h3>%s</h3>%s</div>' % (e(b), bench_chart(models, b)) for b in benches)
         panels += '<div class="panel p-%s">%s</div>' % (t, charts or '<p class="sub">No scores yet.</p>')
     body = '''<main><section class="hero small"><div class="wrap"><h1>Benchmarks</h1>
-<p class="lede">The scores each lab reports for its own models, grouped by task. Labs run these with different settings, so read them as a guide rather than a ranking. Every bar links to where the lab reports it.</p></div></section>
-<section><div class="wrap"><div class="head"><h2>By task</h2>%s</div><div class="grid2">%s</div></div></section></main>''' % (tabs, panels)
+<p class="lede">Compare independent evaluations below, then explore the scores labs report by task. Labs use different settings, so treat their scores as a guide.</p></div></section>
+%s<section><div class="wrap"><div class="head"><h2>By task</h2>%s</div><div class="grid2">%s</div></div></section></main>''' % (rank, tabs, panels)
     return shell('Benchmarks · Open Models', pre, body, 'Benchmarks')
 
 
