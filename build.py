@@ -344,26 +344,17 @@ def seg(label, name, items):
 
 
 def shell(title, pre, body, active):
-    focus_script = '''<script>
-document.addEventListener('click', event => {
-  const label = event.target.closest('label[for]')
-  const input = label && label.control
-  if (!input || !input.classList.contains('sr')) return
-  event.preventDefault()
-  const x = window.scrollX
-  const y = window.scrollY
-  input.checked = true
-  input.dispatchEvent(new Event('change', {bubbles: true}))
-  window.scrollTo({left: x, top: y, behavior: 'instant'})
-})
-</script>'''
+    # Keep each native radio at its visible label so focusing it never targets the page header.
+    for control, key in re.findall(r'(<input [^>]*id="([^"]+)"[^>]*>)', pre):
+        label = '<label for="%s">' % key
+        body = body.replace(label, label + control)
     nav = ''.join('<a href="%s"%s>%s</a>' % (h, ' class="on"' if n == active else '', n)
                   for h, n in (('index.html', 'Overview'), ('models.html', 'Models'), ('benchmarks.html', 'Benchmarks'),
                                ('index.html#contribute', 'Contribute')))
     return ('<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
             '<title>%s</title><meta name="description" content="Open models: how open each one is, how big it is, what it takes to run, '
-            'and how it scores."><link rel="stylesheet" href="style.css"></head><body>%s<header class="top"><div class="wrap bar">'
-            '<a class="brand" href="index.html">Open Models</a><nav>%s</nav></div></header>%s</body></html>') % (e(title), pre, nav, body + focus_script)
+            'and how it scores."><link rel="stylesheet" href="style.css?v=2"></head><body>%s<header class="top"><div class="wrap bar">'
+            '<a class="brand" href="index.html">Open Models</a><nav>%s</nav></div></header>%s</body></html>') % (e(title), '', nav, body)
 
 
 def index_page(models):
@@ -407,7 +398,7 @@ def models_page(models):
            radios('yr', ['all'] + [k for k, _ in YEARS]))
     controls = '<div class="controls">%s%s%s%s%s%s</div>' % (
         seg('Sort', 'sort', SORTS), seg('Type', 'arch', [('all', 'All')] + [(k, n) for k, n, _ in ARCHS]),
-        seg('Made by', 'mk', [('all', 'All')] + KINDS), seg('Openness', 'lvl', [('all', 'All')] + [(k, n) for k, n, _ in LEVELS]),
+        seg('Made by', 'mk', [('all', 'All')] + KINDS), seg('Openness', 'lvl', [('all', 'All')] + [(k, 'Open development + open source' if k == 'development' else n) for k, n, _ in LEVELS]),
         seg('Runs on', 'fit', [('all', 'Any'), ('laptop', 'Laptop'), ('gpu', 'One GPU'), ('node', 'One server')]),
         seg('Year', 'yr', [('all', 'All')] + YEARS))
     tables = ''.join('<div class="sorted s-%s">%s</div>' % (k, table(models, k)) for k, _ in SORTS)
