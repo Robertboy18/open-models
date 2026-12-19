@@ -469,24 +469,15 @@ def bench_page(models):
     return shell('Benchmarks · Open Models', pre, body, 'Benchmarks')
 
 
-def access_page(models):
-    from urllib.parse import quote
-    rows = []
-    for m in sorted(models, key=lambda m: m['model'].casefold()):
-        if not m['hf_id']:
-            continue
-        url = e(link(m))
-        rows.append(f"""<li><div><a href="{url}">{e(m['model'])}</a><small>{e(m['hf_id'])}</small></div>
-<a href="{url}/tree/main">Files</a>
-<a href="https://openrouter.ai/models?q={quote(m['model'])}">Search OpenRouter ↗</a></li>""")
+def access_page():
     body = '''<main id="access"><section class="hero small"><div class="wrap">
 <h1>Access models</h1>
 <p class="lede">Want to try a model, call it from Python or run the weights yourself? Here’s where I’d start.</p>
-<p><a href="#files">Find a specific model ↓</a></p>
+<p>Looking for weights? Search the <a href="models.html">model catalog</a> and click a name to open its Hugging Face repository.</p>
 <div class="routes">
 <article><h2>Try a model in chat</h2>
 <p><a href="https://openrouter.ai/chat">OpenRouter Chat</a> lets you compare answers from several models side by side.</p>
-<p>For math, <a href="https://www.openmathmodel.org/">SAIR Open Math OS</a> offers a shared research workspace with models including Kimi K3.1 Pro, DeepSeek V4.1 Flash and GLM 5.3 Flash.</p>
+<p>For math, <a href="https://www.openmathmodel.org/">SAIR Open Math OS</a> offers a shared research workspace where teams can work together using hosted open models.</p>
 <a href="https://os.openmathmodel.org/">Open the app</a> · <a href="https://apply.openmathmodel.org/">Apply for a team</a></article>
 <article><h2>Use a hosted API</h2>
 <p>Check <a href="https://openrouter.ai/models">OpenRouter</a> for prices and context limits, or use <a href="https://huggingface.co/inference/models">Hugging Face Inference Providers</a> to see who serves a checkpoint.</p>
@@ -496,32 +487,9 @@ def access_page(models):
 <p>For control over the server configuration, follow <a href="https://modal.com/docs/examples/vllm_inference">Modal’s vLLM example</a>. Check GPU costs and scaling settings before deploying.</p></article>
 <article><h2>Run locally</h2>
 <p>Start with the <a href="models.html">hardware filters</a> to narrow down what fits. Leave room for the context window and runtime overhead.</p>
-<p>Look for a packaged version in <a href="https://ollama.com/library">Ollama</a> or download files from the Hugging Face repositories below. Check the model card for license and access requirements.</p></article>
+<p>Look for a packaged version in <a href="https://ollama.com/library">Ollama</a> or download weights directly from <a href="https://huggingface.co/models">Hugging Face</a>. Check the model card for license and access requirements.</p></article>
 </div></div></section>
-<section id="files"><div class="wrap"><h2>Find a model</h2>
-<p>Each name opens its Hugging Face model card. OpenRouter links search its catalog. Availability, versions and prices vary by provider.</p>
-<form role="search" hidden><input type="search" aria-label="Find a model or repository" placeholder="Try Marin, Qwen or DeepSeek"><button>Search</button><button type="reset">Reset</button></form>
-<p role="status"></p><ul class="downloads">''' + ''.join(rows) + '''</ul></div></section></main>
-<script>
-const form = document.querySelector('form')
-const rows = [...document.querySelectorAll('.downloads li')]
-function search() {
-  const normalize = text => text.toLowerCase().replace(/[^a-z0-9]/g, '')
-  const query = normalize(form.querySelector('input').value)
-  let count = 0
-  for (const row of rows) {
-    row.hidden = !normalize(row.firstElementChild.textContent).includes(query)
-    if (!row.hidden) count++
-  }
-  document.querySelector('[role=status]').textContent = count ? count + (count === 1 ? ' repository' : ' repositories') : 'No matches. Try a shorter name.'
-}
-form.hidden = false
-form.oninput = search
-form.onsubmit = event => { event.preventDefault(); search() }
-form.onreset = () => requestAnimationFrame(search)
-window.addEventListener('pageshow', search)
-search()
-</script>'''
+</main>'''
     return shell('Access · Open Models', '', body, 'Access')
 
 
@@ -535,7 +503,7 @@ def main():
     shutil.copytree(ROOT / 'site' / 'fonts', DIST / 'fonts')
     shutil.copy(ROOT / 'site' / 'style.css', DIST / 'style.css')
     (DIST / 'index.html').write_text(index_page(models), encoding='utf-8')
-    (DIST / 'access.html').write_text(access_page(models), encoding='utf-8')
+    (DIST / 'access.html').write_text(access_page(), encoding='utf-8')
     (DIST / 'models.html').write_text(models_page(models), encoding='utf-8')
     (DIST / 'benchmarks.html').write_text(bench_page(models), encoding='utf-8')
     keep = MODEL_COLS + ['arch', 'kind', 'year', 'downloads', 'updated', 'scores', 'indep']
