@@ -9,7 +9,8 @@
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 var(--font)}
 a{color:var(--link);text-decoration:none}a:hover{text-decoration:underline;text-underline-offset:3px}
 code{font:.88em var(--mono)}
-.sr{position:fixed;top:0;left:0;opacity:0;pointer-events:none}
+label{position:relative}
+.sr{position:absolute;top:50%;left:50%;width:1px;height:1px;margin:0;opacity:0;pointer-events:none}
 .wrap{max-width:1040px;margin:0 auto;padding:0 28px}
 h1,h2,h3{font-weight:500;margin:0;letter-spacing:0}
 
@@ -37,7 +38,7 @@ section{padding:44px 0 0}
 .sub{color:var(--muted);font-size:13.5px;line-height:1.55;margin:6px 0 10px;max-width:760px}
 .grid2{display:block}
 .panel{display:none;grid-template-columns:1fr 1fr;gap:36px}
-#task-math:checked~main .p-math,#task-coding:checked~main .p-coding,#task-knowledge:checked~main .p-knowledge,#task-agents:checked~main .p-agents{display:grid}
+body:has(#task-math:checked) main .p-math,body:has(#task-coding:checked) main .p-coding,body:has(#task-knowledge:checked) main .p-knowledge,body:has(#task-agents:checked) main .p-agents{display:grid}
 
 /* tabs and filters: text with an underline for the active choice */
 .tabs,.seg-ctl{display:inline-flex;align-items:baseline;font-size:14px;white-space:nowrap}
@@ -45,38 +46,38 @@ section{padding:44px 0 0}
 .tabs label,.seg-ctl label{cursor:pointer;color:var(--muted);padding:2px 0;border-bottom:1.5px solid transparent;user-select:none;white-space:nowrap}
 .tabs label:hover,.seg-ctl label:hover{color:var(--ink)}
 .seg-ctl b{font-weight:400;color:var(--faint);font-size:13px;margin-right:12px}
-#met-arena:checked~main label[for=met-arena],#met-eci:checked~main label[for=met-eci],#kind-all:checked~main label[for=kind-all],
-#kind-company:checked~main label[for=kind-company],
-#kind-research:checked~main label[for=kind-research],
-#sort-new:checked~main label[for=sort-new],
-#sort-used:checked~main label[for=sort-used],
-#sort-updated:checked~main label[for=sort-updated],
-#sort-small:checked~main label[for=sort-small],
-#sort-large:checked~main label[for=sort-large],
-#arch-all:checked~main label[for=arch-all],
-#arch-dense:checked~main label[for=arch-dense],
-#arch-moe:checked~main label[for=arch-moe],
-#arch-diffusion:checked~main label[for=arch-diffusion],
-#mk-all:checked~main label[for=mk-all],
-#mk-company:checked~main label[for=mk-company],
-#mk-research:checked~main label[for=mk-research],
-#lvl-all:checked~main label[for=lvl-all],
-#lvl-weights:checked~main label[for=lvl-weights],
-#lvl-development:checked~main label[for=lvl-development],
-#lvl-source:checked~main label[for=lvl-source],
-#fit-all:checked~main label[for=fit-all],
-#fit-gpu:checked~main label[for=fit-gpu],
-#fit-node:checked~main label[for=fit-node],
-#yr-all:checked~main label[for=yr-all],
-#yr-2026:checked~main label[for=yr-2026],
-#yr-2025:checked~main label[for=yr-2025],
-#yr-old:checked~main label[for=yr-old],
-#task-math:checked~main label[for=task-math],
-#task-coding:checked~main label[for=task-coding],
-#task-knowledge:checked~main label[for=task-knowledge],
-#task-agents:checked~main label[for=task-agents]
+body:has(#met-arena:checked) main label[for=met-arena],body:has(#met-eci:checked) main label[for=met-eci],body:has(#kind-all:checked) main label[for=kind-all],
+body:has(#kind-company:checked) main label[for=kind-company],
+body:has(#kind-research:checked) main label[for=kind-research],
+body:has(#sort-new:checked) main label[for=sort-new],
+body:has(#sort-used:checked) main label[for=sort-used],
+body:has(#sort-updated:checked) main label[for=sort-updated],
+body:has(#sort-small:checked) main label[for=sort-small],
+body:has(#sort-large:checked) main label[for=sort-large],
+body:has(#arch-all:checked) main label[for=arch-all],
+body:has(#arch-dense:checked) main label[for=arch-dense],
+body:has(#arch-moe:checked) main label[for=arch-moe],
+body:has(#arch-diffusion:checked) main label[for=arch-diffusion],
+body:has(#mk-all:checked) main label[for=mk-all],
+body:has(#mk-company:checked) main label[for=mk-company],
+body:has(#mk-research:checked) main label[for=mk-research],
+body:has(#lvl-all:checked) main label[for=lvl-all],
+body:has(#lvl-weights:checked) main label[for=lvl-weights],
+body:has(#lvl-development:checked) main label[for=lvl-development],
+body:has(#lvl-source:checked) main label[for=lvl-source],
+body:has(#fit-all:checked) main label[for=fit-all],
+body:has(#fit-gpu:checked) main label[for=fit-gpu],
+body:has(#fit-node:checked) main label[for=fit-node],
+body:has(#yr-all:checked) main label[for=yr-all],
+body:has(#yr-2026:checked) main label[for=yr-2026],
+body:has(#yr-2025:checked) main label[for=yr-2025],
+body:has(#yr-old:checked) main label[for=yr-old],
+body:has(#task-math:checked) main label[for=task-math],
+body:has(#task-coding:checked) main label[for=task-coding],
+body:has(#task-knowledge:checked) main label[for=task-knowledge],
+body:has(#task-agents:checked) main label[for=task-agents]
 {color:var(--ink);border-bottom-color:var(--ink)}
-.sr:focus-visible~main .tabs,.sr:focus-visible~main .controls{outline:1px dotted var(--muted)}
+label:has(.sr:focus-visible){outline:1px dotted var(--muted)}
 .controls{display:flex;flex-wrap:wrap;gap:8px 40px;margin:0 0 16px;padding:10px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
 
 /* legend */
@@ -104,16 +105,16 @@ section{padding:44px 0 0}
 
 /* table: rules at top, under the header and at the bottom */
 .tablewrap{overflow-x:auto;border-top:1.5px solid var(--rule);border-bottom:1.5px solid var(--rule)}
-.sorted{display:none}#sort-new:checked~main .s-new,#sort-used:checked~main .s-used,#sort-updated:checked~main .s-updated,#sort-small:checked~main .s-small,#sort-large:checked~main .s-large{display:block}
-#lvl-weights:checked~main tr.row:not(.o-weights),#lvl-development:checked~main tr.row:not(.o-development),#lvl-source:checked~main tr.row:not(.o-source){display:none}
-#arch-dense:checked~main tr.row:not(.a-dense),#arch-moe:checked~main tr.row:not(.a-moe),#arch-diffusion:checked~main tr.row:not(.a-diffusion),#mk-company:checked~main tr.row:not(.k-company),#mk-research:checked~main tr.row:not(.k-research),#yr-2026:checked~main tr.row:not(.y-2026),#yr-2025:checked~main tr.row:not(.y-2025),#yr-old:checked~main tr.row:not(.y-old),#fit-laptop:checked~main tr.row:not(.f-laptop),#fit-gpu:checked~main tr.row.f-node,#fit-gpu:checked~main tr.row.f-cluster,#fit-gpu:checked~main tr.row.f-unknown,#fit-node:checked~main tr.row.f-cluster,#fit-node:checked~main tr.row.f-unknown{display:none}
+.sorted{display:none}body:has(#sort-new:checked) main .s-new,body:has(#sort-used:checked) main .s-used,body:has(#sort-updated:checked) main .s-updated,body:has(#sort-small:checked) main .s-small,body:has(#sort-large:checked) main .s-large{display:block}
+body:has(#lvl-weights:checked) main tr.row:not(.o-weights),body:has(#lvl-development:checked) main tr.row.o-weights,body:has(#lvl-source:checked) main tr.row:not(.o-source){display:none}
+body:has(#arch-dense:checked) main tr.row:not(.a-dense),body:has(#arch-moe:checked) main tr.row:not(.a-moe),body:has(#arch-diffusion:checked) main tr.row:not(.a-diffusion),body:has(#mk-company:checked) main tr.row:not(.k-company),body:has(#mk-research:checked) main tr.row:not(.k-research),body:has(#yr-2026:checked) main tr.row:not(.y-2026),body:has(#yr-2025:checked) main tr.row:not(.y-2025),body:has(#yr-old:checked) main tr.row:not(.y-old),body:has(#fit-laptop:checked) main tr.row:not(.f-laptop),body:has(#fit-gpu:checked) main tr.row.f-node,body:has(#fit-gpu:checked) main tr.row.f-cluster,body:has(#fit-gpu:checked) main tr.row.f-unknown,body:has(#fit-node:checked) main tr.row.f-cluster,body:has(#fit-node:checked) main tr.row.f-unknown{display:none}
 .kp{display:none}
-#met-arena:checked~#kind-all:checked~main .kp.m-arena.k-all,
-#met-arena:checked~#kind-company:checked~main .kp.m-arena.k-company,
-#met-arena:checked~#kind-research:checked~main .kp.m-arena.k-research,
-#met-eci:checked~#kind-all:checked~main .kp.m-eci.k-all,
-#met-eci:checked~#kind-company:checked~main .kp.m-eci.k-company,
-#met-eci:checked~#kind-research:checked~main .kp.m-eci.k-research{display:block}
+body:has(#met-arena:checked):has(#kind-all:checked) main .kp.m-arena.k-all,
+body:has(#met-arena:checked):has(#kind-company:checked) main .kp.m-arena.k-company,
+body:has(#met-arena:checked):has(#kind-research:checked) main .kp.m-arena.k-research,
+body:has(#met-eci:checked):has(#kind-all:checked) main .kp.m-eci.k-all,
+body:has(#met-eci:checked):has(#kind-company:checked) main .kp.m-eci.k-company,
+body:has(#met-eci:checked):has(#kind-research:checked) main .kp.m-eci.k-research{display:block}
 .rank-ctl{display:flex;gap:30px;flex-wrap:wrap}
 table.models{width:100%;border-collapse:collapse;font-size:13.5px;font-variant-numeric:tabular-nums}
 .models th{font-weight:500;text-align:left;font-size:12.5px;padding:9px 10px 7px;border-bottom:1px solid var(--rule);white-space:nowrap;vertical-align:bottom}
