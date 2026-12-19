@@ -435,7 +435,22 @@ form.onreset = () => {
   document.querySelectorAll('.sr').forEach(input => input.checked = input.defaultChecked)
   requestAnimationFrame(filterModels)
 }
-document.addEventListener('change', filterModels)
+// Remember the viewport before focus or scroll anchoring can shift the page.
+const controls = document.querySelector('.controls')
+let origin
+controls.addEventListener('pointerdown', event => {
+  origin = event.target.closest('label') ? [window.scrollX, window.scrollY] : null
+})
+controls.addEventListener('pointercancel', () => { origin = null })
+controls.addEventListener('keydown', () => { origin = null })
+controls.addEventListener('change', () => {
+  const saved = origin
+  origin = null
+  filterModels()
+  if (saved) requestAnimationFrame(() => {
+    window.scrollTo({left: saved[0], top: saved[1], behavior: 'instant'})
+  })
+})
 if (location.hash === '#popular') document.getElementById('sort-used').checked = true
 window.addEventListener('pageshow', filterModels)
 filterModels()
