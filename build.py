@@ -21,7 +21,7 @@ LEVELS = [('weights', 'Open weights', "You can download the weights and run them
           ('development', 'Open development', 'The training code, data and recipe are public too, but the license limits how you can use or change the model.'),
           ('source', 'Open source', 'Everything is public, under a license that lets anyone use, change and share it.')]
 LEVEL_NAME = {k: n for k, n, _ in LEVELS}
-ARCHS = [('dense', 'Dense', '#257de0'), ('moe', 'MoE', '#f47230'), ('diffusion', 'Diffusion', '#00b894')]
+ARCHS = [('dense', 'Dense', '#257de0'), ('moe', 'MoE', '#f47230'), ('other', 'Other', '#00b894')]
 ARCH_NAME = {k: n for k, n, _ in ARCHS}
 ARCH_COLOR = {k: c for k, _, c in ARCHS}
 KINDS = [('company', 'Companies'), ('research', 'Research labs')]
@@ -135,7 +135,9 @@ def load():
             m['ctx'] = num(r['context'], 'context', where, True)
             m['kind'] = kinds[m['lab']]
             text = (m['model'] + ' ' + m['notes']).lower()
-            m['arch'] = arch_over.get(m['model']) or ('diffusion' if 'diffusion' in text or 'llada' in text
+            m['arch'] = arch_over.get(m['model']) or ('other' if 'diffusion' in text or 'llada' in text
+                                                      else 'other' if re.search(r'mamba|hybrid|falcon-h1|jamba|lfm3|rwkv|state.space', text)
+                                                      and not (m['active'] or re.search(MOE_HINT, text, re.I))
                                                       else 'dense' if re.search(r'\bdense\b', text)
                                                       else 'moe' if m['active'] or re.search(MOE_HINT, m['model'] + ' ' + m['notes'], re.I)
                                                       else 'dense')
@@ -353,7 +355,7 @@ def shell(title, pre, body, active):
                                ('access.html', 'Access'), ('index.html#contribute', 'Contribute')))
     return ('<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
             '<title>%s</title><meta name="description" content="Open models: how open each one is, how big it is, what it takes to run, '
-            'and how it scores."><link rel="stylesheet" href="style.css?v=3"></head><body>%s<header class="top"><div class="wrap bar">'
+            'and how it scores."><link rel="stylesheet" href="style.css?v=4"></head><body>%s<header class="top"><div class="wrap bar">'
             '<a class="brand" href="index.html">Open Models</a><nav>%s</nav></div></header>%s</body></html>') % (e(title), '', nav, body)
 
 
@@ -366,7 +368,7 @@ def index_page(models):
 <p class="lede">I’d love to see more of us building AI in the open. The ability to train, study and improve these models is increasingly concentrated in a handful of companies. I think we need more community efforts that bring universities, independent researchers and developers together to share that work.</p>
 <p class="lede">A lot of models get called open, but what you get varies quite a bit. Sometimes you can download the weights and run the model yourself. Other teams also share their training code, data and recipes. Even then, the license can limit what you can build or share.</p>
 <p class="lede">So I put these models in one place to make it easier to see what’s available, how they perform and what you’d need to run them. I hope you’ll discover a few projects you’d like to contribute to along the way. I’ll keep this updated, and PRs are very welcome :)</p>
-<div class="figure">%s%s<p class="sub"><b>Figure 1.</b> Every model here by size and release date. Hover a dot for details, click it for the model card.</p></div>
+<div class="figure">%s%s<p class="sub"><b>Figure 1.</b> Every model here by size and release date. Other includes diffusion models and hybrids such as Falcon-H1. Hybrids with routed experts appear under MoE. Click a dot for the model card.</p></div>
 </div></section>
 <section id="map"><div class="wrap"><div class="head"><h2>Where they come from</h2></div>%s<p class="sub"><b>Figure 2.</b> Open models here by the lab's home country. Hover a country for its labs.</p></div></section>
 <section id="contribute"><div class="wrap"><div class="head"><h2>Contribute</h2></div>
@@ -404,6 +406,7 @@ def models_page(models):
     tables = ''.join('<div class="sorted s-%s">%s</div>' % (k, table(models, k)) for k, _ in SORTS)
     body = '''<main><section id="models"><div class="wrap"><h1>Models</h1>
 <p>Popular ranks models by Hugging Face downloads over the last 30 days.</p>
+<p class="sub">Other includes diffusion models and hybrids such as Falcon-H1. Hybrids with routed experts appear under MoE.</p>
 <form role="search" hidden>
 <input type="search" aria-label="Search by model, lab or country" placeholder="Model, lab or country">
 <button>Search</button><button type="reset">Reset</button>
