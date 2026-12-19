@@ -1,4 +1,4 @@
-"""Build the Open Models site from data/ into dist/. Standard library only, and no JavaScript in the output:
+"""Build the Open Models site from data/ into dist/. Standard library only, with JavaScript for catalog search:
 tabs, sorting and filters are CSS radio buttons, tooltips are SVG <title> elements, the hero figure is a CSS animation.
 
 data/us.csv, china.csv, world.csv   one row per model (see CONTRIBUTING.md)
@@ -28,7 +28,7 @@ KINDS = [('company', 'Companies'), ('research', 'Research labs')]
 TASKS = [('math', 'Math'), ('coding', 'Coding'), ('knowledge', 'Knowledge'), ('agents', 'Agents')]
 TIERS = [('laptop', 'Laptop', 16), ('gpu', 'One GPU', 80), ('node', 'One server', 640), ('cluster', 'Cluster', math.inf)]
 YEARS = [('2026', '2026'), ('2025', '2025'), ('old', 'Earlier')]
-SORTS = [('new', 'Newest'), ('used', 'Most used'), ('updated', 'Recently updated'), ('small', 'Smallest'), ('large', 'Largest')]
+SORTS = [('new', 'Newest'), ('used', 'Popular'), ('updated', 'Recently updated'), ('small', 'Smallest'), ('large', 'Largest')]
 BLUE = ['#cce3fd', '#9dc8f7', '#6aabf1', '#338ced', '#2370cd', '#1757ac', '#0e3d7e']
 ALIASES = {'United States': 'United States of America', 'Czech Republic': 'Czechia'}
 MOE_HINT = r'\bmoe\b|mixture[- ]of[- ]experts|experts?\b|activated|active params|active not stated|active count|-A\d+(\.\d+)?B\b|\bA\d+(\.\d+)?B\b'
@@ -173,7 +173,7 @@ def slug(s):
 
 
 def link(m):
-    return 'https://huggingface.co/' + m['hf_id'] if m['hf_id'] else '#models'
+    return 'https://huggingface.co/' + m['hf_id'] if m['hf_id'] else 'models.html'
 
 
 # ---------- figures ----------
@@ -345,7 +345,7 @@ def seg(label, name, items):
 
 def shell(title, pre, body, active):
     nav = ''.join('<a href="%s"%s>%s</a>' % (h, ' class="on"' if n == active else '', n)
-                  for h, n in (('index.html', 'Overview'), ('index.html#models', 'Models'), ('benchmarks.html', 'Benchmarks'),
+                  for h, n in (('index.html', 'Overview'), ('models.html', 'Models'), ('benchmarks.html', 'Benchmarks'),
                                ('index.html#contribute', 'Contribute')))
     return ('<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
             '<title>%s</title><meta name="description" content="Open models: how open each one is, how big it is, what it takes to run, '
@@ -355,11 +355,7 @@ def shell(title, pre, body, active):
 
 def index_page(models):
     rank_metrics = [('arena', 'Text arena score', 'LMArena'), ('eci', 'Epoch Capabilities Index', 'Epoch AI')]
-    pre = (radios('met', [k for k, _, _ in rank_metrics], 'arena') + radios('kind', ['all', 'company', 'research']) + radios('sort', [k for k, _ in SORTS], 'new') +
-           radios('arch', ['all'] + [k for k, _, _ in ARCHS]) + radios('mk', ['all'] + [k for k, _ in KINDS]) +
-           radios('lvl', ['all'] + [k for k, _, _ in LEVELS]) + radios('fit', ['all', 'laptop', 'gpu', 'node']) +
-           radios('yr', ['all'] + [k for k, _ in YEARS]))
-    defs = ''.join('<div class="def"><span class="badge lv-%s">%s</span><p>%s</p></div>' % (k, n, d) for k, n, d in LEVELS)
+    pre = (radios('met', [k for k, _, _ in rank_metrics], 'arena') + radios('kind', ['all', 'company', 'research']))
     legend = '<div class="legend">%s<span><i class="ringkey"></i>open data and code</span></div>' % ''.join(
         '<span><i style="background:%s"></i>%s</span>' % (col, n) for _, n, col in ARCHS)
     fig = 1
@@ -373,28 +369,71 @@ def index_page(models):
             '</div></section>') % (
         seg('Source', 'met', [(k, src) for k, _, src in rank_metrics]),
         seg('Made by', 'kind', [('all', 'All')] + KINDS), panels)
+    body = '''<main>
+<section class="hero"><div class="wrap">
+<h1>Open Models</h1>
+<p class="lede">I’d love to see more of us building AI in the open. The ability to train, study and improve these models is increasingly concentrated in a handful of companies. I think we need more community efforts that bring universities, independent researchers and developers together to share that work.</p>
+<p class="lede">A lot of models get called open, but what you get varies quite a bit. Sometimes you can download the weights and run the model yourself. Other teams also share their training code, data and recipes. Even then, the license can limit what you can build or share.</p>
+<p class="lede">So I put these models in one place to make it easier to see what’s available, how they perform and what you’d need to run them. I hope you’ll discover a few projects you’d like to contribute to along the way. I’ll keep this updated, and PRs are very welcome :)</p>
+<p class="browse"><a href="models.html">Search all models →</a> <a href="models.html#popular">Popular models</a></p>
+<div class="figure">%s%s<p class="sub"><b>Figure 1.</b> Every model here by size and release date. Hover a dot for details, click it for the model card.</p></div>
+</div></section>
+%s
+<section id="map"><div class="wrap"><div class="head"><h2>Where they come from</h2></div>%s<p class="sub"><b>Figure %d.</b> Open models here by the lab's home country. Hover a country for its labs.</p></div></section>
+<section id="contribute"><div class="wrap"><div class="head"><h2>Contribute</h2></div>
+<p>Missing a model, or a number is off? Edit the CSV files in <code>data/</code> and open a pull request. The page rebuilds on every merge. The levels follow the spirit of the <a href="https://isitopen.ai/">Model Openness Framework</a> and the <a href="https://osai-index.eu">European Open Source AI Index</a>. The data is also available as <a href="data.json">data.json</a>.</p>
+<p class="sub">Sources. Text arena scores: LMArena (Arena Intelligence, Inc.), <a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset">Arena Leaderboard Dataset</a>, CC BY 4.0, ratings rounded to integers. Epoch AI, &lsquo;Capabilities &amp; benchmarking&rsquo;. Published online at epoch.ai. Retrieved from &lsquo;<a href="https://epoch.ai/benchmarks">https://epoch.ai/benchmarks</a>&rsquo; [online resource], CC BY 4.0. Parameters, licenses and downloads: Hugging Face. Lab-reported scores: each lab's model card or report, linked on every bar. Map outlines: Natural Earth (public domain).</p></div></section>
+</main>''' % (legend, hero_figure(models), rank, world_map(models), fig + 1)
+    return shell('Open Models', pre, body, 'Overview')
+
+
+def models_page(models):
+    pre = (radios('sort', [k for k, _ in SORTS], 'new') +
+           radios('arch', ['all'] + [k for k, _, _ in ARCHS]) + radios('mk', ['all'] + [k for k, _ in KINDS]) +
+           radios('lvl', ['all'] + [k for k, _, _ in LEVELS]) + radios('fit', ['all', 'laptop', 'gpu', 'node']) +
+           radios('yr', ['all'] + [k for k, _ in YEARS]))
     controls = '<div class="controls">%s%s%s%s%s%s</div>' % (
         seg('Sort', 'sort', SORTS), seg('Type', 'arch', [('all', 'All')] + [(k, n) for k, n, _ in ARCHS]),
         seg('Made by', 'mk', [('all', 'All')] + KINDS), seg('Openness', 'lvl', [('all', 'All')] + [(k, n) for k, n, _ in LEVELS]),
         seg('Runs on', 'fit', [('all', 'Any'), ('laptop', 'Laptop'), ('gpu', 'One GPU'), ('node', 'One server')]),
         seg('Year', 'yr', [('all', 'All')] + YEARS))
     tables = ''.join('<div class="sorted s-%s">%s</div>' % (k, table(models, k)) for k, _ in SORTS)
-    body = '''<main>
-<section class="hero"><div class="wrap">
-<h1>Open Models</h1>
-<p class="lede">A lot of models get called open, but they're open in very different ways, and it's surprisingly hard to see which is which, how big a model is, or what you need to run it. So I put them in one place. I'll keep it updated, and PRs are very welcome :)</p>
-<div class="defs">%s</div>
-<div class="figure">%s%s<p class="sub"><b>Figure 1.</b> Every model here by size and release date. Hover a dot for details, click it for the model card.</p></div>
-</div></section>
-%s
-<section id="map"><div class="wrap"><div class="head"><h2>Where they come from</h2></div>%s<p class="sub"><b>Figure %d.</b> Open models here by the lab's home country. Hover a country for its labs.</p></div></section>
-<section id="models"><div class="wrap"><div class="head"><h2>All models</h2></div>%s<div class="tablewrap">%s</div>
+    body = '''<main><section id="models"><div class="wrap"><h1>Models</h1>
+<p>Popular ranks models by Hugging Face downloads over the last 30 days.</p>
+<form role="search" hidden>
+<input type="search" aria-label="Search by model, lab or country" placeholder="Model, lab or country">
+<button>Search</button><button type="reset">Reset</button>
+</form>
+%s<p role="status" aria-live="polite"></p><div class="tablewrap">%s</div>
 <p class="sub">Memory counts the weights at int4; hover it for int8 and bf16. Long contexts need more for the KV cache. Downloads are from Hugging Face. Data as of %s.</p></div></section>
-<section id="contribute"><div class="wrap"><div class="head"><h2>Contribute</h2></div>
-<p>Missing a model, or a number is off? Edit the CSV files in <code>data/</code> and open a pull request. The page rebuilds on every merge. The levels follow the spirit of the <a href="https://isitopen.ai/">Model Openness Framework</a> and the <a href="https://osai-index.eu">European Open Source AI Index</a>. The data is also available as <a href="data.json">data.json</a>.</p>
-<p class="sub">Sources. Text arena scores: LMArena (Arena Intelligence, Inc.), <a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset">Arena Leaderboard Dataset</a>, CC BY 4.0, ratings rounded to integers. Epoch AI, &lsquo;Capabilities &amp; benchmarking&rsquo;. Published online at epoch.ai. Retrieved from &lsquo;<a href="https://epoch.ai/benchmarks">https://epoch.ai/benchmarks</a>&rsquo; [online resource], CC BY 4.0. Parameters, licenses and downloads: Hugging Face. Lab-reported scores: each lab's model card or report, linked on every bar. Map outlines: Natural Earth (public domain).</p></div></section>
-</main>''' % (defs, legend, hero_figure(models), rank, world_map(models), fig + 1, controls, tables, date.today().isoformat())
-    return shell('Open Models', pre, body, 'Overview')
+</main>
+<script>
+const form = document.querySelector('form')
+const field = form.querySelector('input')
+const statusLine = document.querySelector('[role=status]')
+const groups = [...document.querySelectorAll('.sorted')].map(group =>
+  [...group.querySelectorAll('.row')].map(row => [row, row.cells[0].textContent.toLowerCase()]))
+function filterModels() {
+  const terms = field.value.toLowerCase().trim().split(' ').filter(Boolean)
+  const rows = groups.find(group => group[0][0].closest('.sorted').offsetWidth)
+  if (!rows) return
+  for (const [row, text] of rows) row.hidden = !terms.every(term => text.includes(term))
+  const count = rows.filter(([row]) => row.offsetHeight).length
+  statusLine.textContent = count ? count + (count === 1 ? ' model' : ' models') : 'No matches. Try another search or reset the filters.'
+}
+form.hidden = false
+form.oninput = filterModels
+form.onsubmit = event => { event.preventDefault(); filterModels() }
+form.onreset = () => {
+  document.querySelectorAll('.sr').forEach(input => input.checked = input.defaultChecked)
+  requestAnimationFrame(filterModels)
+}
+document.addEventListener('change', filterModels)
+if (location.hash === '#popular') document.getElementById('sort-used').checked = true
+window.addEventListener('pageshow', filterModels)
+filterModels()
+</script>''' % (controls, tables, date.today().isoformat())
+    return shell('Models · Open Models', pre, body, 'Models')
 
 
 def bench_page(models):
@@ -422,6 +461,7 @@ def main():
     shutil.copytree(ROOT / 'site' / 'fonts', DIST / 'fonts')
     shutil.copy(ROOT / 'site' / 'style.css', DIST / 'style.css')
     (DIST / 'index.html').write_text(index_page(models), encoding='utf-8')
+    (DIST / 'models.html').write_text(models_page(models), encoding='utf-8')
     (DIST / 'benchmarks.html').write_text(bench_page(models), encoding='utf-8')
     keep = MODEL_COLS + ['arch', 'kind', 'year', 'downloads', 'updated', 'scores', 'indep']
     (DIST / 'data.json').write_text(json.dumps([{k: m[k] for k in keep} for m in models], indent=1, ensure_ascii=False))
