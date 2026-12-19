@@ -96,7 +96,7 @@ def license_line(m):
     name = m['license'] or 'unknown'
     url = c.get('license_url', '')
     head = '<a href="%s">%s</a>' % (e(url), e(name)) if url.startswith('http') else e(name)
-    return '%s%s%s' % (head, ' · ' + kind if kind else '', '. ' + e(c['license_terms']) if c.get('license_terms') else '')
+    return '%s%s%s' % (head, ' · ' + kind if kind else '', '. ' + e(c['license_terms'][:1].upper() + c['license_terms'][1:]) if c.get('license_terms') else '')
 
 
 def issue_link(m):
@@ -138,11 +138,10 @@ def model_page(m, LEVEL_NAME, ARCH_NAME, fmt_params):
     return '''<main><section class="hero small"><div class="wrap"><p class="crumb"><a href="models.html">Models</a></p><h1>%s</h1></div></section>
 <section><div class="wrap two">
 <div><table class="facts">%s</table>%s</div>
-<div><h2>What is released</h2>%s<p class="sub">%s</p>%s</div>
+<div><h2>What is released</h2>%s%s</div>
 </div></section>
 <section><div class="wrap"><p class="sub">%s<a href="%s">Report a mistake</a> · <a href="methodology.html">How this is checked</a></p></div></section></main>''' % (
-        e(m['model']), rows, mem, checklist(m),
-        e(m['comp'].get('notes', '')), sc, ('Last checked %s. ' % checked) if checked else '', e(issue_link(m)), )
+        e(m['model']), rows, mem, checklist(m), sc, ('Last checked %s. ' % checked) if checked else '', e(issue_link(m)), )
 
 
 def run_page(models, fmt_params, LEVEL_NAME):

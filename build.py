@@ -353,7 +353,7 @@ def shell(title, pre, body, active):
         body = body.replace(label, label + control)
     nav = ''.join('<a href="%s"%s>%s</a>' % (h, ' class="on"' if n == active else '', n)
                   for h, n in (('index.html', 'Overview'), ('models.html', 'Models'), ('benchmarks.html', 'Benchmarks'),
-                               ('run.html', 'Run it'), ('access.html', 'Access'), ('methodology.html', 'Methodology')))
+                               ('run.html', 'Run it'), ('access.html', 'Access'), ('methodology.html', 'About')))
     return ('<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
             '<title>%s</title><meta name="description" content="Open models: how open each one is, how big it is, what it takes to run, '
             'and how it scores."><link rel="stylesheet" href="style.css?v=4"></head><body>%s<header class="top"><div class="wrap bar">'
@@ -528,7 +528,7 @@ def main():
     pre, body, style = features.run_page(models, fmt_params, LEVEL_NAME)
     (DIST / 'run.html').write_text(shell('What can I run? · Open Models', pre, body + style, 'Run it'), encoding='utf-8')
     (DIST / 'methodology.html').write_text(shell('Methodology · Open Models', '', features.methodology_page(
-        len(models), sum(1 for m in models if m['comp']), sum(1 for m in models if m['kv'])), 'Methodology'), encoding='utf-8')
+        len(models), sum(1 for m in models if m['comp']), sum(1 for m in models if m['kv'])), 'About'), encoding='utf-8')
     keep = MODEL_COLS + ['arch', 'kind', 'year', 'downloads', 'updated', 'scores', 'indep']
     (DIST / 'data.json').write_text(json.dumps([{k: m[k] for k in keep} for m in models], indent=1, ensure_ascii=False))
     print('%d models, %d lab scores, %d independent scores' % (len(models), sum(len(m['scores']) for m in models),
