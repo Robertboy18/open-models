@@ -45,6 +45,12 @@ def enrich(models):
         seen.add(m['page'])
         c = comps.get(m['hf_id'] or m['model'], {})
         m['comp'] = c
+        if c:
+            code, data = c.get('training_code', '').startswith('http'), c.get('training_data', '').startswith('http')
+            implied = 'source' if code and data and c.get('license_commercial') == 'yes' else 'development' if code and data else 'weights'
+            if implied != m['openness']:
+                raise SystemExit('build failed: %s is listed as %s but its checklist in components.csv says %s'
+                                 % (m['model'], m['openness'], implied))
         m['kv'] = kv.get(m['hf_id'])
     return models
 

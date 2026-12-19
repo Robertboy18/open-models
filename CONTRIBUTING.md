@@ -33,6 +33,8 @@ hf_id,task,benchmark,score,setting,source_url
 
 - `data/labs.csv` says whether each lab is a company or a research lab (universities, nonprofits and public institutes). A new lab needs a row here.
 - `data/arch.csv` sets the architecture (dense, moe or diffusion) when it can't be read from the row.
+- `data/components.csv` is the openness checklist and the plain-language license for each model: links to the released training code, training data, data recipe, evaluation code and technical report, whether commercial use is allowed, and the date it was checked. A model's `openness` level has to match its checklist, and the build checks this.
+- `data/kv.json` is written by `python3 kvcache.py` from each model's config.json and gives the KV-cache size per token used on the Run it page.
 - `data/independent.csv` holds scores from independent evaluators whose data license allows reuse (LMArena's leaderboard dataset and Epoch AI, both CC BY 4.0).
 
 ## Checking your change
