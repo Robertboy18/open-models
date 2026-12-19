@@ -350,10 +350,10 @@ def shell(title, pre, body, active):
         body = body.replace(label, label + control)
     nav = ''.join('<a href="%s"%s>%s</a>' % (h, ' class="on"' if n == active else '', n)
                   for h, n in (('index.html', 'Overview'), ('models.html', 'Models'), ('benchmarks.html', 'Benchmarks'),
-                               ('index.html#contribute', 'Contribute')))
+                               ('access.html', 'Access'), ('index.html#contribute', 'Contribute')))
     return ('<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
             '<title>%s</title><meta name="description" content="Open models: how open each one is, how big it is, what it takes to run, '
-            'and how it scores."><link rel="stylesheet" href="style.css?v=2"></head><body>%s<header class="top"><div class="wrap bar">'
+            'and how it scores."><link rel="stylesheet" href="style.css?v=3"></head><body>%s<header class="top"><div class="wrap bar">'
             '<a class="brand" href="index.html">Open Models</a><nav>%s</nav></div></header>%s</body></html>') % (e(title), '', nav, body)
 
 
@@ -466,6 +466,62 @@ def bench_page(models):
     return shell('Benchmarks · Open Models', pre, body, 'Benchmarks')
 
 
+def access_page(models):
+    from urllib.parse import quote
+    rows = []
+    for m in sorted(models, key=lambda m: m['model'].casefold()):
+        if not m['hf_id']:
+            continue
+        url = e(link(m))
+        rows.append(f"""<li><div><a href="{url}">{e(m['model'])}</a><small>{e(m['hf_id'])}</small></div>
+<a href="{url}/tree/main">Files</a>
+<a href="https://openrouter.ai/models?q={quote(m['model'])}">Search OpenRouter ↗</a></li>""")
+    body = '''<main id="access"><section class="hero small"><div class="wrap">
+<h1>Access models</h1>
+<p class="lede">Want to try a model, call it from Python or run the weights yourself? Here’s where I’d start.</p>
+<p><a href="#files">Find a specific model ↓</a></p>
+<div class="routes">
+<article><h2>Try a model in chat</h2>
+<p><a href="https://openrouter.ai/chat">OpenRouter Chat</a> lets you compare answers from several models side by side.</p>
+<p>For math, <a href="https://www.openmathmodel.org/">SAIR Open Math OS</a> offers a shared research workspace with models including Kimi K3.1 Pro, DeepSeek V4.1 Flash and GLM 5.3 Flash.</p>
+<a href="https://os.openmathmodel.org/">Open the app</a> · <a href="https://apply.openmathmodel.org/">Apply for a team</a></article>
+<article><h2>Use a hosted API</h2>
+<p>Check <a href="https://openrouter.ai/models">OpenRouter</a> for prices and context limits, or use <a href="https://huggingface.co/inference/models">Hugging Face Inference Providers</a> to see who serves a checkpoint.</p>
+<p>For a direct API, check the model lists at <a href="https://www.together.ai/models">Together AI</a>, <a href="https://fireworks.ai/models">Fireworks AI</a> and <a href="https://console.groq.com/docs/models">Groq</a>.</p></article>
+<article><h2>Deploy on cloud GPUs</h2>
+<p>If you need a dedicated endpoint, <a href="https://modal.com/docs/examples/llm_endpoint">Modal Endpoints</a> walks you through serving open weights behind an OpenAI-compatible API.</p>
+<p>For control over the server configuration, follow <a href="https://modal.com/docs/examples/vllm_inference">Modal’s vLLM example</a>. Check GPU costs and scaling settings before deploying.</p></article>
+<article><h2>Run locally</h2>
+<p>Start with the <a href="models.html">hardware filters</a> to narrow down what fits. Leave room for the context window and runtime overhead.</p>
+<p>Look for a packaged version in <a href="https://ollama.com/library">Ollama</a> or download files from the Hugging Face repositories below. Check the model card for license and access requirements.</p></article>
+</div></div></section>
+<section id="files"><div class="wrap"><h2>Find a model</h2>
+<p>Each name opens its Hugging Face model card. OpenRouter links search its catalog. Availability, versions and prices vary by provider.</p>
+<form role="search" hidden><input type="search" aria-label="Find a model or repository" placeholder="Try Marin, Qwen or DeepSeek"><button>Search</button><button type="reset">Reset</button></form>
+<p role="status"></p><ul class="downloads">''' + ''.join(rows) + '''</ul></div></section></main>
+<script>
+const form = document.querySelector('form')
+const rows = [...document.querySelectorAll('.downloads li')]
+function search() {
+  const normalize = text => text.toLowerCase().replace(/[^a-z0-9]/g, '')
+  const query = normalize(form.querySelector('input').value)
+  let count = 0
+  for (const row of rows) {
+    row.hidden = !normalize(row.firstElementChild.textContent).includes(query)
+    if (!row.hidden) count++
+  }
+  document.querySelector('[role=status]').textContent = count ? count + (count === 1 ? ' repository' : ' repositories') : 'No matches. Try a shorter name.'
+}
+form.hidden = false
+form.oninput = search
+form.onsubmit = event => { event.preventDefault(); search() }
+form.onreset = () => requestAnimationFrame(search)
+window.addEventListener('pageshow', search)
+search()
+</script>'''
+    return shell('Access · Open Models', '', body, 'Access')
+
+
 def main():
     models = load()
     if not models:
@@ -476,6 +532,7 @@ def main():
     shutil.copytree(ROOT / 'site' / 'fonts', DIST / 'fonts')
     shutil.copy(ROOT / 'site' / 'style.css', DIST / 'style.css')
     (DIST / 'index.html').write_text(index_page(models), encoding='utf-8')
+    (DIST / 'access.html').write_text(access_page(models), encoding='utf-8')
     (DIST / 'models.html').write_text(models_page(models), encoding='utf-8')
     (DIST / 'benchmarks.html').write_text(bench_page(models), encoding='utf-8')
     keep = MODEL_COLS + ['arch', 'kind', 'year', 'downloads', 'updated', 'scores', 'indep']
