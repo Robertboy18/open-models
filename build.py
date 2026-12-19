@@ -344,13 +344,23 @@ def seg(label, name, items):
 
 
 def shell(title, pre, body, active):
+    focus_script = '''<script>
+document.addEventListener('click', event => {
+  const label = event.target.closest('label[for]')
+  const input = label && label.control
+  if (!input || !input.classList.contains('sr')) return
+  event.preventDefault()
+  input.focus({preventScroll: true})
+  input.click()
+})
+</script>'''
     nav = ''.join('<a href="%s"%s>%s</a>' % (h, ' class="on"' if n == active else '', n)
                   for h, n in (('index.html', 'Overview'), ('models.html', 'Models'), ('benchmarks.html', 'Benchmarks'),
                                ('index.html#contribute', 'Contribute')))
     return ('<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
             '<title>%s</title><meta name="description" content="Open models: how open each one is, how big it is, what it takes to run, '
             'and how it scores."><link rel="stylesheet" href="style.css"></head><body>%s<header class="top"><div class="wrap bar">'
-            '<a class="brand" href="index.html">Open Models</a><nav>%s</nav></div></header>%s</body></html>') % (e(title), pre, nav, body)
+            '<a class="brand" href="index.html">Open Models</a><nav>%s</nav></div></header>%s</body></html>') % (e(title), pre, nav, body + focus_script)
 
 
 def index_page(models):
