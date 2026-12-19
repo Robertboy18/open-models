@@ -57,7 +57,7 @@ body:has(#sort-large:checked) main label[for=sort-large],
 body:has(#arch-all:checked) main label[for=arch-all],
 body:has(#arch-dense:checked) main label[for=arch-dense],
 body:has(#arch-moe:checked) main label[for=arch-moe],
-body:has(#arch-diffusion:checked) main label[for=arch-diffusion],
+body:has(#arch-other:checked) main label[for=arch-other],
 body:has(#mk-all:checked) main label[for=mk-all],
 body:has(#mk-company:checked) main label[for=mk-company],
 body:has(#mk-research:checked) main label[for=mk-research],
@@ -107,7 +107,7 @@ label:has(.sr:focus-visible){outline:1px dotted var(--muted)}
 .tablewrap{overflow-x:auto;border-top:1.5px solid var(--rule);border-bottom:1.5px solid var(--rule)}
 .sorted{display:none}body:has(#sort-new:checked) main .s-new,body:has(#sort-used:checked) main .s-used,body:has(#sort-updated:checked) main .s-updated,body:has(#sort-small:checked) main .s-small,body:has(#sort-large:checked) main .s-large{display:block}
 body:has(#lvl-weights:checked) main tr.row:not(.o-weights),body:has(#lvl-development:checked) main tr.row.o-weights,body:has(#lvl-source:checked) main tr.row:not(.o-source){display:none}
-body:has(#arch-dense:checked) main tr.row:not(.a-dense),body:has(#arch-moe:checked) main tr.row:not(.a-moe),body:has(#arch-diffusion:checked) main tr.row:not(.a-diffusion),body:has(#mk-company:checked) main tr.row:not(.k-company),body:has(#mk-research:checked) main tr.row:not(.k-research),body:has(#yr-2026:checked) main tr.row:not(.y-2026),body:has(#yr-2025:checked) main tr.row:not(.y-2025),body:has(#yr-old:checked) main tr.row:not(.y-old),body:has(#fit-laptop:checked) main tr.row:not(.f-laptop),body:has(#fit-gpu:checked) main tr.row.f-node,body:has(#fit-gpu:checked) main tr.row.f-cluster,body:has(#fit-gpu:checked) main tr.row.f-unknown,body:has(#fit-node:checked) main tr.row.f-cluster,body:has(#fit-node:checked) main tr.row.f-unknown{display:none}
+body:has(#arch-dense:checked) main tr.row:not(.a-dense),body:has(#arch-moe:checked) main tr.row:not(.a-moe),body:has(#arch-other:checked) main tr.row:not(.a-other),body:has(#mk-company:checked) main tr.row:not(.k-company),body:has(#mk-research:checked) main tr.row:not(.k-research),body:has(#yr-2026:checked) main tr.row:not(.y-2026),body:has(#yr-2025:checked) main tr.row:not(.y-2025),body:has(#yr-old:checked) main tr.row:not(.y-old),body:has(#fit-laptop:checked) main tr.row:not(.f-laptop),body:has(#fit-gpu:checked) main tr.row.f-node,body:has(#fit-gpu:checked) main tr.row.f-cluster,body:has(#fit-gpu:checked) main tr.row.f-unknown,body:has(#fit-node:checked) main tr.row.f-cluster,body:has(#fit-node:checked) main tr.row.f-unknown{display:none}
 .kp{display:none}
 body:has(#met-arena:checked):has(#kind-all:checked) main .kp.m-arena.k-all,
 body:has(#met-arena:checked):has(#kind-company:checked) main .kp.m-arena.k-company,
