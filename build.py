@@ -350,8 +350,11 @@ document.addEventListener('click', event => {
   const input = label && label.control
   if (!input || !input.classList.contains('sr')) return
   event.preventDefault()
-  input.focus({preventScroll: true})
-  input.click()
+  const x = window.scrollX
+  const y = window.scrollY
+  input.checked = true
+  input.dispatchEvent(new Event('change', {bubbles: true}))
+  window.scrollTo({left: x, top: y, behavior: 'instant'})
 })
 </script>'''
     nav = ''.join('<a href="%s"%s>%s</a>' % (h, ' class="on"' if n == active else '', n)
@@ -376,8 +379,23 @@ def index_page(models):
 </div></section>
 <section id="map"><div class="wrap"><div class="head"><h2>Where they come from</h2></div>%s<p class="sub"><b>Figure 2.</b> Open models here by the lab's home country. Hover a country for its labs.</p></div></section>
 <section id="contribute"><div class="wrap"><div class="head"><h2>Contribute</h2></div>
-<p>Missing a model, or a number is off? Edit the CSV files in <code>data/</code> and open a pull request. The page rebuilds on every merge. The levels follow the spirit of the <a href="https://isitopen.ai/">Model Openness Framework</a> and the <a href="https://osai-index.eu">European Open Source AI Index</a>. The data is also available as <a href="data.json">data.json</a>.</p>
-<p class="sub">Sources. Text arena scores: LMArena (Arena Intelligence, Inc.), <a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset">Arena Leaderboard Dataset</a>, CC BY 4.0, ratings rounded to integers. Epoch AI, &lsquo;Capabilities &amp; benchmarking&rsquo;. Published online at epoch.ai. Retrieved from &lsquo;<a href="https://epoch.ai/benchmarks">https://epoch.ai/benchmarks</a>&rsquo; [online resource], CC BY 4.0. Parameters, licenses and downloads: Hugging Face. Lab-reported scores: each lab's model card or report, linked on every bar. Map outlines: Natural Earth (public domain).</p></div></section>
+<p>Know a model I missed or spotted a mistake? I’d love your help keeping this up to date.</p>
+<ul>
+<li>Check the <a href="https://github.com/Robertboy18/open-models/blob/main/CONTRIBUTING.md">contribution guide</a> and find the right <a href="https://github.com/Robertboy18/open-models/tree/main/data">CSV file</a>.</li>
+<li>Add a model or correct an entry. Include a link to the model card, paper or release so others can check it.</li>
+<li>Open a <a href="https://github.com/Robertboy18/open-models/pulls">pull request</a>. The site updates automatically when it’s merged.</li>
+</ul>
+<p>You can also <a href="data.json">download the data as JSON</a> for your own projects.</p>
+<h3>Sources</h3>
+<ul>
+<li><b>Openness.</b> I drew on the <a href="https://isitopen.ai/">Model Openness Framework</a> and the <a href="https://osai-index.eu/">European Open Source AI Index</a> for the three categories.</li>
+<li><b>Model details.</b> Parameter counts, licenses and download figures come from <a href="https://huggingface.co/models">Hugging Face</a>.</li>
+<li><b>Text Arena.</b> LMArena (Arena Intelligence, Inc.), <a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset">Arena Leaderboard Dataset</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. I rounded ratings to the nearest integer.</li>
+<li><b>Capabilities Index.</b> Epoch AI, <a href="https://epoch.ai/benchmarks">Capabilities &amp; benchmarking</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</li>
+<li><b>Lab benchmarks.</b> Each bar links to the model card or report where the lab published its score.</li>
+<li><b>Map outlines.</b> <a href="https://www.naturalearthdata.com/">Natural Earth</a> (public domain).</li>
+</ul>
+<p class="sub">Made using AI. If something looks off, please <a href="https://github.com/Robertboy18/open-models/issues">flag it on GitHub</a>.</p></div></section>
 </main>''' % (legend, hero_figure(models), world_map(models))
     return shell('Open Models', '', body, 'Overview')
 
