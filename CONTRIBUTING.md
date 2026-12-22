@@ -4,7 +4,7 @@ Thanks for helping! Everything on the page comes from the CSV files in `data/`, 
 
 ## Models
 
-Add a row to `data/us.csv`, `data/china.csv` or `data/world.csv`:
+Add a row to `data/models.csv`:
 
 ```
 model,hf_id,lab,country,released,total_params_b,active_params_b,context,license,openness,openness_evidence,notes
@@ -21,7 +21,7 @@ model,hf_id,lab,country,released,total_params_b,active_params_b,context,license,
 
 ## Scores
 
-Add rows to `data/<region>-scores.csv`:
+Add rows to `data/scores.csv`:
 
 ```
 hf_id,task,benchmark,score,setting,source_url

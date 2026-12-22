@@ -21,7 +21,7 @@ def fetch(repo):
 
 
 def main():
-    ids = sorted({row['hf_id'] for f in (ROOT / 'data' / n for n in ('us.csv', 'china.csv', 'world.csv')) if f.exists()
+    ids = sorted({row['hf_id'] for f in (ROOT / 'data' / n for n in ('models.csv',)) if f.exists()
                   for row in csv.DictReader(f.open(encoding='utf-8')) if row['hf_id']})
     out = {}
     for repo in ids:

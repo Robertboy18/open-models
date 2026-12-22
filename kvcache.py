@@ -85,7 +85,7 @@ def kv_gb(entry, tokens):
 
 
 def main():
-    ids = sorted({r['hf_id'] for n in ('us.csv', 'china.csv', 'world.csv')
+    ids = sorted({r['hf_id'] for n in ('models.csv',)
                   for r in csv.DictReader((ROOT / 'data' / n).open(encoding='utf-8')) if r['hf_id']})
     out, miss = {}, []
     for repo in ids:

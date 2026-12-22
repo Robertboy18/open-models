@@ -1,8 +1,8 @@
 """Build the Open Models site from data/ into dist/. Standard library only, with JavaScript for catalog search:
 tabs, sorting and filters are CSS radio buttons, tooltips are SVG <title> elements, the hero figure is a CSS animation.
 
-data/us.csv, china.csv, world.csv   one row per model (see CONTRIBUTING.md)
-data/*-scores.csv                   lab-reported benchmark scores (benchmarks page)
+data/models.csv                     one row per model (see CONTRIBUTING.md)
+data/scores.csv                     lab-reported benchmark scores (benchmarks page)
 data/independent.csv                scores from independent evaluators (front-page ranking)
 data/labs.csv                       lab -> company or research
 data/hf.json                        Hugging Face downloads and dates (written by refresh.py)
@@ -100,7 +100,7 @@ def load():
     kinds = {r['lab']: r['kind'] for r in read('labs.csv')}
     arch_over = {r['model']: r['arch'] for r in read('arch.csv')}
     scores, indep = defaultdict(list), defaultdict(list)
-    for f in sorted((ROOT / 'data').glob('*-scores.csv')):
+    for f in [ROOT / 'data' / 'scores.csv']:
         for i, r in enumerate(read(f.name), 2):
             where = '%s:%d' % (f.name, i)
             if r.get('task') not in dict(TASKS):
@@ -117,9 +117,9 @@ def load():
                                                   as_of=(r.get('as_of') or '').strip(), url=r['url'].strip()))
     hf = json.loads((ROOT / 'data' / 'hf.json').read_text()) if (ROOT / 'data' / 'hf.json').exists() else {}
     models, seen = [], set()
-    for region in ('us', 'china', 'world'):
-        for i, r in enumerate(read(region + '.csv'), 2):
-            where = '%s.csv:%d' % (region, i)
+    if True:
+        for i, r in enumerate(read('models.csv'), 2):
+            where = 'models.csv:%d' % i
             if r['openness'] not in LEVEL_NAME:
                 fail('openness %r in %s' % (r['openness'], where))
             if not re.fullmatch(r'\d{4}-\d\d-\d\d', r['released'].strip()):
